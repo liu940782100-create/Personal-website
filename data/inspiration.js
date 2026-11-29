@@ -1,6 +1,116 @@
 /* 本文件由 tools/fetch_inspiration.mjs 维护（定时 + 手动触发）；a* 为采集条目，i* 为人工示例 */
 window.DATA_INSPIRATION = [
   {
+    "id": "a2026112950",
+    "platform": "B站",
+    "domain": "军事",
+    "track": "军事",
+    "title": "“直-20家族”，再添新成员！",
+    "author": "央视军事",
+    "link": "https://www.bilibili.com/video/BV1N91LzHEUk",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "11月29日，一架海军舰载反潜直升机直-20F抵达珠海，这是该型直升机首次公开亮相。本届中国航展期间，直-20F直升机将以地面静展方式向公众开放。（总台记者 钱…",
+    "narrativeAnalysis": {
+      "hook": "“直-20家族”，再添新成员！",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112951",
+    "platform": "B站",
+    "domain": "军事",
+    "track": "军事",
+    "title": "开军车的班长 VS 坐军车的我",
+    "author": "央视军事",
+    "link": "https://www.bilibili.com/video/BV16u1TzJE86",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "先过涉水路段、过了小坡又过大坡……总台记者刘姝杉@车长来了 带你到联勤保障部队某团的通用运输车上，体验模拟战地驾驶训练是什么感觉。刘姝杉直呼：“这个速度还慢吗？…",
+    "narrativeAnalysis": {
+      "hook": "开军车的班长 VS 坐军车的我",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112952",
+    "platform": "B站",
+    "domain": "军事",
+    "track": "军事",
+    "title": "歼-35A开弹舱？神秘万吨大驱是谁？能说的都说了～",
+    "author": "央视军事",
+    "link": "https://www.bilibili.com/video/BV1MX1KzcE5v",
+    "published": "2026-11-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "第十六届中国国际航空航天博览会将于12月7日至13日在珠海举办。本周，空军和海军都相继发布了关于本届航展的新消息。在诸多参展装备中，可以重点关注哪些？飞行表演中…",
+    "narrativeAnalysis": {
+      "hook": "歼-35A开弹舱？神秘万吨大驱是谁？",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112953",
+    "platform": "B站",
+    "domain": "军事",
+    "track": "军事",
+    "title": "都知道他们先飞，咱家领先！我们嘴角难压的背后却是……【我是周瑜】",
+    "author": "央视军事",
+    "link": "https://www.bilibili.com/video/BV1oZ1uzWEyh",
+    "published": "2026-11-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "都知道他们先飞，咱家领先！我们嘴角难压的背后却是……【我是周瑜】",
+    "narrativeAnalysis": {
+      "hook": "都知道他们先飞，咱家领先！我们嘴角难",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112954",
+    "platform": "B站",
+    "domain": "军事",
+    "track": "军事",
+    "title": "太空交接，完成！航天员将带回“神秘礼物”",
+    "author": "央视军事",
+    "link": "https://www.bilibili.com/video/BV1Pk1TzoEaG",
+    "published": "2026-11-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "据中国载人航天工程办公室消息，北京时间2026年11月28日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。根据任务计划安排，首名外籍航…",
+    "narrativeAnalysis": {
+      "hook": "太空交接，完成！航天员将带回“神秘礼",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
     "id": "a2026112641",
     "platform": "B站",
     "domain": "财经",
@@ -23,72 +133,6 @@ window.DATA_INSPIRATION = [
     }
   },
   {
-    "id": "a2026112657",
-    "platform": "B站",
-    "domain": "军事",
-    "track": "军事",
-    "title": "官宣！空军33型主战装备亮相中国航展",
-    "author": "央视军事",
-    "link": "https://www.bilibili.com/video/BV19byUzXEw7",
-    "published": "2026-11-26",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-26"
-    },
-    "contentSummary": "第十六届中国国际航空航天博览会将于12月7日至13日在珠海举办，空军采取“飞行展示+地面静态展示”相结合方式，选派33型60余件装备参展。飞行展示方面，中国空军…",
-    "narrativeAnalysis": {
-      "hook": "官宣！空军33型主战装备亮相中国航展",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112658",
-    "platform": "B站",
-    "domain": "军事",
-    "track": "军事",
-    "title": "“胜利后一起去北京！”93岁志愿军老战士带9位牺牲战友看天安门",
-    "author": "央视军事",
-    "link": "https://www.bilibili.com/video/BV1HXyUzTEqX",
-    "published": "2026-11-26",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-26"
-    },
-    "contentSummary": "“战友，咱们今天坐车就到北京去了。”93岁的志愿军老战士李建华带着一张1951年拍摄的全班合影来到天安门，照片中9位战友牺牲时平均年龄仅16岁。他通过这样的方式…",
-    "narrativeAnalysis": {
-      "hook": "“胜利后一起去北京！”93岁志愿军老",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112659",
-    "platform": "B站",
-    "domain": "军事",
-    "track": "军事",
-    "title": "历史首次！“中国空间站，我来啦！”",
-    "author": "央视军事",
-    "link": "https://www.bilibili.com/video/BV1KHymzzE4s",
-    "published": "2026-11-26",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-26"
-    },
-    "contentSummary": "北京时间2026年11月25日8时18分，搭载神舟二十四号载人飞船的长征二号F遥二十四运载火箭在酒泉卫星发射中心点火发射。由汤洪波、武毅和巴基斯坦航天员穆罕默德…",
-    "narrativeAnalysis": {
-      "hook": "历史首次！“中国空间站，我来啦！”",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
     "id": "a2026112609",
     "platform": "B站",
     "domain": "财经",
@@ -105,50 +149,6 @@ window.DATA_INSPIRATION = [
     "contentSummary": "【巫师】全球最大电诈集团的背后，陈志的资本博弈",
     "narrativeAnalysis": {
       "hook": "【巫师】全球最大电诈集团的背后，陈志",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112625",
-    "platform": "B站",
-    "domain": "军事",
-    "track": "军事",
-    "title": "出征 发射 对接 进驻！咱家空间站又6了~",
-    "author": "央视军事",
-    "link": "https://www.bilibili.com/video/BV1kdyzzVEc9",
-    "published": "2026-11-25",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-26"
-    },
-    "contentSummary": "11月25日，神舟二十四号载人飞船发射任务取得圆满成功。一起回顾神舟二十四号航天员乘组从出征、发射、交会对接到穿舱以及进驻中国空间站的全过程。（视频编辑：崔晨耘…",
-    "narrativeAnalysis": {
-      "hook": "出征 发射 对接 进驻！咱家空间站又",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112626",
-    "platform": "B站",
-    "domain": "军事",
-    "track": "军事",
-    "title": "画面公开！空中母舰？飞行中投放无人机……",
-    "author": "央视军事",
-    "link": "https://www.bilibili.com/video/BV1K6yZzTEy4",
-    "published": "2026-11-25",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-26"
-    },
-    "contentSummary": "近日，奥地利成功完成一项无人直升机概念验证试验。试验中，S-100无人直升机在飞行过程中携带并释放了一架HSCD-1小型高速无人机。释放后，S-100并未立即返…",
-    "narrativeAnalysis": {
-      "hook": "画面公开！空中母舰？飞行中投放无人机",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
@@ -199,22 +199,115 @@ window.DATA_INSPIRATION = [
     }
   },
   {
-    "id": "a2026112347",
-    "platform": "B站",
+    "id": "a2026112942",
+    "platform": "BBC中文",
     "domain": "政治",
     "track": "政治",
-    "title": "【时政纪录片】共创亚太美好未来——习近平主席出席亚太经合组织第三十三次领导人非正式会议及相关活动纪实",
-    "author": "央视新闻",
-    "link": "https://www.bilibili.com/video/BV1eTyLzfEsr",
-    "published": "2026-11-22",
+    "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
+    "author": "BBC中文",
+    "link": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29",
+    "intl": 1,
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-11-23"
+      "collected": "2026-11-29"
     },
-    "contentSummary": "【时政纪录片】共创亚太美好未来——习近平主席出席亚太经合组织第三十三次领导人非正式会议及相关活动纪实",
+    "contentSummary": "由英國和以色列公司組成的合資企業即將開始勘探石油和天然氣，但阿根廷以維護其主權為由試圖阻止該項目。",
     "narrativeAnalysis": {
-      "hook": "【时政纪录片】共创亚太美好未来——习",
+      "hook": "英阿福克蘭群島爭議再起 阿根廷叫停石",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112943",
+    "platform": "BBC中文",
+    "domain": "政治",
+    "track": "政治",
+    "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
+    "author": "BBC中文",
+    "link": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29",
+    "intl": 1,
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "這12枚在鞋盒中發現的罕見中國銀元，曾被原主人視為「一文不值」。",
+    "narrativeAnalysis": {
+      "hook": "鞋盒內「一文不值」的中國老銀元 以2",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112944",
+    "platform": "法广",
+    "domain": "政治",
+    "track": "政治",
+    "title": "国民党守住双北 民进党夺走台中",
+    "author": "© Ann Wang, Reuters & Chiang Ying-ying, AP - Montage RFI",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9B%BD%E6%B0%91%E5%85%9A%E5%AE%88%E4%BD%8F%E5%8F%8C%E5%8C%97-%E6%B0%91%E8%BF%9B%E5%85%9A%E5%A4%BA%E8%B5%B0%E5%8F%B0%E4%B8%AD",
+    "published": "2026-11-29",
+    "intl": 1,
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "台湾本次地方选举，因受民进党台北市长候选人沈伯洋带动的“洋流”效应激荡，加之一些民调烘托，舆情风雨飘摇，在野的国民党执政的台北和新北两市似摇摇欲坠，结果，国民党…",
+    "narrativeAnalysis": {
+      "hook": "国民党守住双北 民进党夺走台中",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112945",
+    "platform": "法广",
+    "domain": "政治",
+    "track": "政治",
+    "title": "基辅无惧开辟新战线 欧洲国家举棋不定",
+    "author": "© Bureau de presse des forces de l'est de la Libye (Armée nationale libyenne)Document fourni via Reuters",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9F%BA%E8%BE%85%E6%97%A0%E6%83%A7%E5%BC%80%E8%BE%9F%E6%96%B0%E6%88%98%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E5%9B%BD%E5%AE%B6%E4%B8%BE%E6%A3%8B%E4%B8%8D%E5%AE%9A",
+    "published": "2026-11-29",
+    "intl": 1,
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "乌克兰近日在波罗的海和地中海袭击了俄罗斯船只，甚至将行动范围扩大到了利比亚的班加西港。面对这一新的局势升级，欧洲各国在支持与担忧之间举棋不定。",
+    "narrativeAnalysis": {
+      "hook": "基辅无惧开辟新战线 欧洲国家举棋不定",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112946",
+    "platform": "法广",
+    "domain": "政治",
+    "track": "政治",
+    "title": "台湾地方选举：民进党赢得10县市 国民党守住台北",
+    "author": "REUTERS - Ann Wang",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE-%E6%B0%91%E8%BF%9B%E5%85%9A%E8%B5%A2%E5%BE%9710%E5%8E%BF%E5%B8%82-%E5%9B%BD%E6%B0%91%E5%85%9A%E5%AE%88%E4%BD%8F%E5%8F%B0%E5%8C%97",
+    "published": "2026-11-29",
+    "intl": 1,
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "台湾九合一地方选举周日（11月29日）凌晨完成开票。执政的民进党拿下10个县市，席次较四年前翻倍，并夺回台湾人口第二多的城市台中。在野的国民党赢得11个县市，继…",
+    "narrativeAnalysis": {
+      "hook": "台湾地方选举：民进党赢得10县市 国",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
@@ -267,22 +360,462 @@ window.DATA_INSPIRATION = [
     }
   },
   {
-    "id": "a2026112919",
-    "platform": "中新网",
-    "domain": "政治",
-    "track": "政治",
-    "title": "美方被曝正施压以色列落实加沙停火协议",
-    "author": "中新网·国际",
-    "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+    "id": "a2026112914",
+    "platform": "媒体报道",
+    "domain": "科技",
+    "track": "科技",
+    "title": "AI Agent技能封装新模式：Skills的目录结构与动态加载机制 - CSDN",
+    "author": "CSDN",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4aG1tZzh6N1BTOUhIOWtFQ3Fpdk5ER1VQUUxyWEppXzJXRUhPZVhvZWhtRmRpWWNSYWhHSXBRRVdXd0prdEd0NEVMMlJVMm9SdUdBVWV0eDdOcmFTMmdr?oc=5",
     "published": "2026-11-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-11-29"
     },
-    "contentSummary": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。",
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
     "narrativeAnalysis": {
-      "hook": "美方被曝正施压以色列落实加沙停火协议",
+      "hook": "AI Agent技能封装新模式：Sk",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112915",
+    "platform": "媒体报道",
+    "domain": "科技",
+    "track": "科技",
+    "title": "AI Agent插件契约：plugin.json设计原理与工程实践 - CSDN",
+    "author": "CSDN",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XVnpTS001amQxLWtBc29obUVNR05YVVdSSHZSOUFhUFh5Ymc5ai0zb2k1cnYzZVd3TGllWXcwaWI1VmFqX3ZHN1JEQ0FOS1VDQmNsZlYxaUZMbmZlMDhn?oc=5",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "AI Agent插件契约：plugi",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112916",
+    "platform": "InfoQ",
+    "domain": "科技",
+    "track": "科技",
+    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+    "author": "InfoQ中文",
+    "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "Datadog 正在为其智能体可观测性平台新增在线实验功能，让工程团队能够基于真实生产流量对比不同版本的 AI 智能体，不必完全依赖预设评估数据集。",
+    "narrativeAnalysis": {
+      "hook": "Datadog 将生产环境实验能力引",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112920",
+    "platform": "InfoQ",
+    "domain": "科技",
+    "track": "科技",
+    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+    "author": "InfoQ中文",
+    "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "点击查看原文>",
+    "narrativeAnalysis": {
+      "hook": "如何构建并实践生产级 SRE Age",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112921",
+    "platform": "InfoQ",
+    "domain": "科技",
+    "track": "科技",
+    "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+    "author": "InfoQ中文",
+    "link": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "Azure Logic Apps Standard 推出本地 CLI 预览版。",
+    "narrativeAnalysis": {
+      "hook": "微软给 AI 编码智能体配上“权威命",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112922",
+    "platform": "IT之家",
+    "domain": "科技",
+    "track": "科技",
+    "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/034/152.htm",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。修正案的核心内容是对开发和运营高性能 AI 的企业，强制要求采取安…",
+    "narrativeAnalysis": {
+      "hook": "日本拟修改人工智能法：要求企业防范 ",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112932",
+    "platform": "IT之家",
+    "domain": "科技",
+    "track": "科技",
+    "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/034/150.htm",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "IT之家 11 月 29 日消息，11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣启动。…",
+    "narrativeAnalysis": {
+      "hook": "上海交大李政道研究所启动 AI 驱动",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112933",
+    "platform": "IT之家",
+    "domain": "科技",
+    "track": "科技",
+    "title": "曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/034/147.htm",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "IT之家 11 月 29 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W46（IT之家注：11 月 …",
+    "narrativeAnalysis": {
+      "hook": "曝华为 Pura X Max 阔折叠",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112934",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "融资保证金比例降至80%明起施行 各证券公司已做好准备",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739620.shtml",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "此前，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例由100%调低至80%，相关规则调整明起正式施行。记者了解到，目前各家证券公司…",
+    "narrativeAnalysis": {
+      "hook": "融资保证金比例降至80%明起施行 各",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112935",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "“童话边城”对接大湾区 新疆布尔津县赴穗招商引资推介",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739577.shtml",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "中新网广州11月29日电 (记者 程景伟)新疆阿勒泰地区布尔津县招商引资推介会28日在广州举行。从祖国西北边陲的“童话布尔津”到改革开放前沿的活力广州，跨越四千…",
+    "narrativeAnalysis": {
+      "hook": "“童话边城”对接大湾区 新疆布尔津县",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112936",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739524.shtml",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "中新网海口11月29日电 (记者 王子谦)海南全岛封关运作即将满一年，有意“掘金”自贸港的市场主体关注开放机遇。中共海南省委深改办(自贸港工委办)副主任王奉利2…",
+    "narrativeAnalysis": {
+      "hook": "海南官员谈自贸港机遇：多项政策能“同",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112937",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "外媒关注中国经济持续向好多个积极信号",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739626.shtml",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "全球媒体聚焦 | 外媒关注中国经济持续向好多个积极信号",
+    "narrativeAnalysis": {
+      "hook": "外媒关注中国经济持续向好多个积极信号",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112938",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "“跟着赛事去旅行”：2026黄山马拉松“赛事护照”激活体育文旅消费",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/ty/2026/11-29/10739582.shtml",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "中新网黄山11月29日电(江婉琪)29日，2026黄山马拉松暨首届亚洲大师马拉松赛在安徽省黄山市鸣枪开赛。跑者杜海楼和太太从香港赶来参赛。他说：“很方便，差不多…",
+    "narrativeAnalysis": {
+      "hook": "“跟着赛事去旅行”：2026黄山马拉",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112955",
+    "platform": "中国军网",
+    "domain": "军事",
+    "track": "军事",
+    "title": "信息支援部队某部某业务室引导科研骨干增强党性修养",
+    "author": "中国军网",
+    "link": "http://www.81.cn/yw_208727/16502591.html",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "信息支援部队某部某业务室引导科研骨干增强党性修养",
+    "narrativeAnalysis": {
+      "hook": "信息支援部队某部某业务室引导科研骨干",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112956",
+    "platform": "中国军网",
+    "domain": "军事",
+    "track": "军事",
+    "title": "寒冬雨夜淬剑锋!火箭军某旅组织复杂天候条件下火力突击训练",
+    "author": "中国军网",
+    "link": "http://www.81.cn/yw_208727/16502601.html",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "寒冬雨夜淬剑锋!火箭军某旅组织复杂天候条件下火力突击训练",
+    "narrativeAnalysis": {
+      "hook": "寒冬雨夜淬剑锋!火箭军某旅组织复杂天",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112957",
+    "platform": "中国军网",
+    "domain": "军事",
+    "track": "军事",
+    "title": "海军勤务学院某系以赛促教提高年轻教员能力素质",
+    "author": "中国军网",
+    "link": "http://www.81.cn/yw_208727/16502603.html",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "海军勤务学院某系以赛促教提高年轻教员能力素质",
+    "narrativeAnalysis": {
+      "hook": "海军勤务学院某系以赛促教提高年轻教员",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112958",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "【视频】华为乾崑+宁德时代换电！东风奕派EP7首发亮相 - 汽车之家",
+    "author": "汽车之家",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xNVRUSUhQR0xxakU0MmNsYmhyLS05TXNLa3pmeHpkcG85TXZwRWFONThlWGdDVVU2SHdLUS1nTVdnZWVMai1vNm9aeEpXUGhMRkxiTFk0aVdEaDg?oc=5",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "【视频】华为乾崑+宁德时代换电！东风",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112959",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "有望带来超400亿元投资！宁德时代多项目签约湖南 - Sohu",
+    "author": "Sohu",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGprdFdMeDJoTW4wMHo1RUJfY2xZWEgxWUx2M2NUUHprUGVDYUR2c2hIS1VaZUFZOUhlN01vd1VEbi1kQ2pSUDUwWklsbXlFRHNoVE1IcExRczFiXzJDcS1Eem9fN2pXTVk3YzFQeUx0VlZaYUExa1pmcjRSRFZrSFEyTXA3dFMyQ253bw?oc=5",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "有望带来超400亿元投资！宁德时代多",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112960",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "从“百城签约”到“百店开业”：宁家服务按下新能源后市场规模化“加速键” - 新浪新闻",
+    "author": "新浪新闻",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CQWRhT21nMWliYTRwa3pRWldxSWNPSkJaQjEtU0JFbWxkYmd3QlFwcjRGMGJlaGdMbWNkQk91RlpOcUs5Y2VrT1BCMlo5Y21HSENaWC13YWlJdU12UFQzaDVBaVhieXV3QzNsa192YjUyVHBKMEE?oc=5",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "从“百城签约”到“百店开业”：宁家服",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112961",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "亿纬锂能获得实用新型专利授权：“一种液冷板、储能装置及用电系统”_专利_经营动态_数据解析 - 证券之星",
+    "author": "证券之星",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SUmxhQW1YZk9PQzhYOGFJT1V4S2sxT194VWJ0LWRkVTNocHNrVmpfS2lQc295eHBLRVRreE1GUjBXdWFzYmJoMGpSZnptR2ZOX0VsX0FNb2JyUEREdGttRGZn?oc=5",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "亿纬锂能获得实用新型专利授权：“一种液冷板、储能装置及用电系统”_专利_经营动态_数据解析 证券之星",
+    "narrativeAnalysis": {
+      "hook": "亿纬锂能获得实用新型专利授权：“一种",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026112962",
+    "platform": "中新网",
+    "domain": "储能",
+    "track": "储能",
+    "title": "工程盾构始发掘进 佛山强健高铁新城“电网主动脉”",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739600.shtml",
+    "published": "2026-11-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-11-29"
+    },
+    "contentSummary": "中新网佛山11月29日电 (程景伟 魏江博)由中铁隧道局集团有限公司承建的佛山220千伏城北输变电线路通道建设工程1号井盾构机始发仪式28日在佛山市禅城区举行。…",
+    "narrativeAnalysis": {
+      "hook": "工程盾构始发掘进 佛山强健高铁新城“",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
@@ -311,82 +844,13 @@ window.DATA_INSPIRATION = [
     }
   },
   {
-    "id": "a2026112923",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "台灣「九合一」選舉：六都市長候選人簡介",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/cwlymzm5mnxyo/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-28",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "這場選舉將影響藍綠政治版圖，六都選情備受關注，包括台北、新北、桃園、台中、台南、高雄，BBC中文整理各地候選人的簡介。",
-    "narrativeAnalysis": {
-      "hook": "台灣「九合一」選舉：六都市長候選人簡",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112924",
-    "platform": "法广",
-    "domain": "政治",
-    "track": "政治",
-    "title": "高市称将果断强化安保政策，但日本五年防卫费却拟压缩至低于60万亿日元，引发美方与执政联盟不满",
-    "author": "© Ng Han Guan/POOL AP via AP - Ng Han Guan",
-    "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E9%AB%98%E5%B8%82%E7%A7%B0%E5%B0%86%E6%9E%9C%E6%96%AD%E5%BC%BA%E5%8C%96%E5%AE%89%E4%BF%9D%E6%94%BF%E7%AD%96%EF%BC%8C%E4%BD%86%E6%97%A5%E6%9C%AC%E4%BA%94%E5%B9%B4%E9%98%B2%E5%8D%AB%E8%B4%B9%E5%8D%B4%E6%8B%9F%E5%8E%8B%E7%BC%A9%E8%87%B3%E4%B8%8D%E5%88%B060%E4%B8%87%E4%BA%BF%E6%97%A5%E5%85%83%EF%BC%8C%E5%BC%95%E5%8F%91%E7%BE%8E%E6%96%B9%E4%B8%8E%E6%89%A7%E6%94%BF%E8%81%94%E7%9B%9F%E5%9D%87%E8%A1%A8%E4%B8%8D%E6%BB%A1",
-    "published": "2026-11-28",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "综合共同社等多家日本媒体报道，日本首相高市早苗就计划于年内修订的三份安全保障相关文件表示，将“果断作出必要决断”修订安保三文件。然而，另有消息指出，日本政府已开…",
-    "narrativeAnalysis": {
-      "hook": "高市称将果断强化安保政策，但日本五年",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112843",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "台灣「九合一」選舉：投票結束 全台各地投票所隨即開票",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-28",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-28"
-    },
-    "contentSummary": "台灣1965萬選民將票選縣市長、地方議員、鄉鎮村里長等將近1.11萬名公職人員，同時公投決定日後能源政策。",
-    "narrativeAnalysis": {
-      "hook": "台灣「九合一」選舉：投票結束 全台各",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112901",
+    "id": "a2026112963",
     "platform": "媒体报道",
-    "domain": "科技",
-    "track": "科技",
-    "title": "腾讯、小红书都在招人加码个人智能体 - Sohu",
-    "author": "Sohu",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTl1Y2VFWC1LVlYzaUJCSjh2dFhpZnV1Y0laMW5kOTJObHNsaDc1VzRuYkxPa3ZyOHVOZk5ZMTc0NHRHeWFKZm1XMjJXRzJ5OW5yNUVaNy16Tkk4aldCRDZpeVlpVlZfSTg0cXU3MTFEZVNJNW5RLTk4cWNxS3M4Q3BlRHJkU25x?oc=5",
+    "domain": "储能",
+    "track": "储能",
+    "title": "国轩高科发布全球首款移动充换电生态丨卡车之友网 - 汽车之家",
+    "author": "汽车之家",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ycDJjYk5IZkhRS1pXeGh5bkFGMm9QYkdudWhnaUE3OVBpQkJ2cWhUb0puVHZGZVBpdmdMVzg4ZFdKcEVEY1RGa2I2U2Y4T2prX2ViUTVwZFBFZW9jS2c?oc=5",
     "published": "2026-11-28",
     "metrics": {
       "likes": 0,
@@ -395,337 +859,7 @@ window.DATA_INSPIRATION = [
     },
     "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
     "narrativeAnalysis": {
-      "hook": "腾讯、小红书都在招人加码个人智能体 ",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112902",
-    "platform": "媒体报道",
-    "domain": "科技",
-    "track": "科技",
-    "title": "全球AI大厂集体押注PA，个人智能体进入中国时间 - 电子工程专辑EE Times China",
-    "author": "电子工程专辑EE Times China",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90N3FGNWt2cUVDcld5MHpIRmlocW1pTE9ENHBONFhySXNMSkVZcnREY2Y4aDJrTnBlUjdyeXNWYVRBZ1RGVFAyNmFRME5tQlV4X2VN?oc=5",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "全球AI大厂集体押注PA，个人智能体进入中国时间 电子工程专辑EE Times China",
-    "narrativeAnalysis": {
-      "hook": "全球AI大厂集体押注PA，个人智能体",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112903",
-    "platform": "媒体报道",
-    "domain": "科技",
-    "track": "科技",
-    "title": "AI Agent正重塑牧场“决策账本”丨新经济观察 - 新浪财经_金融信息服务商",
-    "author": "新浪财经_金融信息服务商",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRDF6TU5nb0lTRk52cUxJRVhtTG1ucmFRMjF4bElUcjR1WkJ3TnpnWThfQ2dzamZZWmdxMW5WX0xmSG5pV1NydmdkNEUwaDFnYnB3V3lPOVZqak1CdmNFVGZLZ3NiYW9zNVQtRUtCRUE1eGx1R0t3amtQQ01jZGZLZEFCZw?oc=5",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "AI Agent正重塑牧场“决策账本",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112904",
-    "platform": "InfoQ",
-    "domain": "科技",
-    "track": "科技",
-    "title": "谷歌发布新一代 TPU，开发者：真正重要的不是芯片",
-    "author": "InfoQ中文",
-    "link": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&utm_medium=article",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "Google 开源 TPU Sync，加速 TPU 上的 KV 缓存与权重传输。",
-    "narrativeAnalysis": {
-      "hook": "谷歌发布新一代 TPU，开发者：真正",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112905",
-    "platform": "InfoQ",
-    "domain": "科技",
-    "track": "科技",
-    "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
-    "author": "InfoQ中文",
-    "link": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "Anthropic 上市不到一周，Dario 陷入舆论漩涡。",
-    "narrativeAnalysis": {
-      "hook": "股价破发、用户抱怨、创始人套现，An",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112906",
-    "platform": "InfoQ",
-    "domain": "科技",
-    "track": "科技",
-    "title": "“观测未来大会”前瞻 | AI 时代，可观测性将迎来怎样的进化？",
-    "author": "InfoQ中文",
-    "link": "https://www.infoq.cn/article/deKZOTSuqBy0T3VYMpTE?utm_source=rss&utm_medium=article",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "点击查看原文>",
-    "narrativeAnalysis": {
-      "hook": "“观测未来大会”前瞻 | AI 时代",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112907",
-    "platform": "爱范儿",
-    "domain": "科技",
-    "track": "科技",
-    "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
-    "author": "爱范儿",
-    "link": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "猛将也懂兵法，可当帅才。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "narrativeAnalysis": {
-      "hook": "24.98 万元起，2027 款坦克",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112908",
-    "platform": "爱范儿",
-    "domain": "科技",
-    "track": "科技",
-    "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
-    "author": "爱范儿",
-    "link": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "narrativeAnalysis": {
-      "hook": "对话蔚来李斌：传统汽车工业是打鼓，智",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112909",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "三个维度透视前10个月规上工业利润走势",
-    "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739389.shtml",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "国家统计局11月27日发布数据显示，1至10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1至9月份加快0.5个百分…",
-    "narrativeAnalysis": {
-      "hook": "三个维度透视前10个月规上工业利润走",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112910",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "冰雪旅游全域升温燃动冬日文旅 “冷资源”释放“热活力”催生“热消费”",
-    "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739376.shtml",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "央视网消息：随着气温降低，吉林2026—2027新雪季已经全面启幕，各大滑雪场陆续开板。",
-    "narrativeAnalysis": {
-      "hook": "冰雪旅游全域升温燃动冬日文旅 “冷资",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112911",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "企业利润“晴雨表”，一幅动能转换“透视图”（经济时评）",
-    "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739370.shtml",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "随着“个子”越长越高、“体格”越发健硕，高技术制造业必将为经济发展注入更多源源不断的新动能。",
-    "narrativeAnalysis": {
-      "hook": "企业利润“晴雨表”，一幅动能转换“透",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112912",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "深圳首趟集拼跨境电商海铁联运班列开行",
-    "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/ydyl/2026/11-28/10739445.shtml",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "中新网深圳11月28日电 (郭军 刘霁慧)一趟满载55个标准集装箱日用百货的集拼跨境电商班列27日从深圳平湖南铁路物流枢纽鸣笛驶出，经平盐铁路抵达盐田港装船，出…",
-    "narrativeAnalysis": {
-      "hook": "深圳首趟集拼跨境电商海铁联运班列开行",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112913",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "2026年海南自贸港世界动力艇大赛暨中国摩托艇超级联赛开幕",
-    "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/ty/2026/11-28/10739431.shtml",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "中新网三亚11月28日电 (刘嘉鹏)2026年海南自贸港世界动力艇大赛暨中国摩托艇超级联赛(简称“海南动力艇大赛”)28日在三亚市三亚湾开幕。来自国内外24支队…",
-    "narrativeAnalysis": {
-      "hook": "2026年海南自贸港世界动力艇大赛暨",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112925",
-    "platform": "中国军网",
-    "domain": "军事",
-    "track": "军事",
-    "title": "扎根大漠的沙枣树，和官兵们一起静静守护着雷达阵地",
-    "author": "中国军网",
-    "link": "http://www.81.cn/yw_208727/16502470.html",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "扎根大漠的沙枣树，和官兵们一起静静守护着雷达阵地",
-    "narrativeAnalysis": {
-      "hook": "扎根大漠的沙枣树，和官兵们一起静静守",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112926",
-    "platform": "中国军网",
-    "domain": "军事",
-    "track": "军事",
-    "title": "拆掉花架子，西部战区陆军某旅依法依规整治形式主义",
-    "author": "中国军网",
-    "link": "http://www.81.cn/yw_208727/16502472.html",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "一份没有附加条件的活动通知、一场简单却高效的示范任务，记录着西部战区陆军某旅依法依规推进整治形式主义为基层减负的决心与实践。",
-    "narrativeAnalysis": {
-      "hook": "拆掉花架子，西部战区陆军某旅依法依规",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112927",
-    "platform": "中国军网",
-    "domain": "军事",
-    "track": "军事",
-    "title": "一张提示卡 亮出明白账，陆军某部规范来队家属就餐交费",
-    "author": "中国军网",
-    "link": "http://www.81.cn/yw_208727/16502471.html",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "一张提示卡 亮出明白账，陆军某部规范来队家属就餐交费",
-    "narrativeAnalysis": {
-      "hook": "一张提示卡 亮出明白账，陆军某部规范",
+      "hook": "国轩高科发布全球首款移动充换电生态丨",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
@@ -752,138 +886,6 @@ window.DATA_INSPIRATION = [
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
-  },
-  {
-    "id": "a2026112930",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "东风、华为、宁德时代三巨头联手打造 奕派EP7广州车展首发 - 央视网",
-    "author": "央视网",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JUWJacThiM0RwTzBmZ19NQm13Wk9qSWdwUkpsQWJZZ0tDMHV3dENQTWVLQ09VZEgxSDhOT3JQeFpQdEM5OHlJZEJYazQ1bkNHb2daM3JUSVlyeXJFUG9DY3ctWGVXTm5ZOUJUODZqcFl6c2VNYWt0NA?oc=5",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "东风、华为、宁德时代三巨头联手打造 ",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112931",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "又一家电池巨头入股！百年船厂加码新能源船舶 - 新浪财经",
-    "author": "新浪财经",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vdllDd3BVRkoxczJDalNJUy1iZWtwMm5uN29DMXVaT3o1SHhTd1E3M0lBQzNPejJ6M0hiT3AxRG5aTXlCYjFuekVBZ2lQcC03UTlDTnRIdjJud1J3T1lQMFZ5N3QxOFUwSHlLUm9sMDh2THBmM1VfUw?oc=5",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-29"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "又一家电池巨头入股！百年船厂加码新能",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112859",
-    "platform": "北极星储能网",
-    "domain": "储能",
-    "track": "储能",
-    "title": "中天储能科技硬核赋能！ 北马其顿Berovo 15MWh储能项目有序推进",
-    "author": "北极星储能网",
-    "link": "https://news.bjx.com.cn/html/20261128/1522054.shtml",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-28"
-    },
-    "contentSummary": "中天储能科技硬核赋能！ 北马其顿Berovo 15MWh储能项目有序推进",
-    "narrativeAnalysis": {
-      "hook": "中天储能科技硬核赋能！ 北马其顿Be",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112860",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "11月27日光伏ETF浦银基金份额减少300万份，重仓股特变电工、隆基绿能、阳光电源_基金提醒_雷达 - 证券之星",
-    "author": "证券之星",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SV043cTBycjVwYTRpM1AyUXRjMWtrVnZ0OUctaVdZdGpnMFVlZFczOUFINXE0RDJPT0x3SnhzWm9GMzU4TVl4OUp4NWh4eHREaHlGZjdpcjE1YkIzYWJKLWNn?oc=5",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-28"
-    },
-    "contentSummary": "11月27日光伏ETF浦银基金份额减少300万份，重仓股特变电工、隆基绿能、阳光电源_基金提醒_雷达 证券之星",
-    "narrativeAnalysis": {
-      "hook": "11月27日光伏ETF浦银基金份额减",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112861",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "东风+华为+宁德时代，奕派EP7把三家绝活拼进一台轿跑 - 汽车之家",
-    "author": "汽车之家",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DNlRkbzlCQVBCNVdHYjY2aTNIR1lXOThzSVV0MS00bFYyeVAydnFZUThQUWpfYVBGSkJjU0FZSGZiR2dYQTgxbHZ6Z2pBRkJpRUJ2NUREZ2ZjV3M?oc=5",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-28"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "东风+华为+宁德时代，奕派EP7把三",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026112862",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "湖南携手宁德时代，释放什么信号？ - Sohu",
-    "author": "Sohu",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM2ptNExGbUl2akU0cmZTOVkwZ2xoUE0zaHVtaHBtV2kwMFdXemlkN2pYMVA3b3AyVDNNcXI4QW1ibm0yN0ZmMXlWVUdrS191VDZTTGQ4X1o2RFUtb0lSLXU4Y0xsUmJvUTAxZlJLeWJ1OHhlR1JjcllDbUtLcUhUMV90WVY1SnNzOV82SA?oc=5",
-    "published": "2026-11-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-11-28"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "湖南携手宁德时代，释放什么信号？ -",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
   }
 ];
-window.DATA_INSPIRATION_META = {"updatedAt":"2026-11-29","added":25,"total":40,"tracks":{"财经":8,"军事":8,"政治":8,"储能":8,"科技":8}};
+window.DATA_INSPIRATION_META = {"updatedAt":"2026-11-29","added":32,"total":40,"tracks":{"军事":8,"财经":8,"政治":8,"科技":8,"储能":8}};
