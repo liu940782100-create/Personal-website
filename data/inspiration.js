@@ -45,6 +45,28 @@ window.DATA_INSPIRATION = [
     }
   },
   {
+    "id": "a2026122041",
+    "platform": "B站",
+    "domain": "政治",
+    "track": "政治",
+    "title": "日本战犯用南京血土造的“血观音”，还在为军国主义招魂",
+    "author": "央视新闻",
+    "link": "https://www.bilibili.com/video/BV1MUUezEEYM",
+    "published": "2026-12-18",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "日本战犯用南京血土造的“血观音”，还在为军国主义招魂",
+    "narrativeAnalysis": {
+      "hook": "日本战犯用南京血土造的“血观音”，还",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
     "id": "a2026122017",
     "platform": "B站",
     "domain": "政治",
@@ -105,28 +127,6 @@ window.DATA_INSPIRATION = [
     "contentSummary": "据日本媒体12月17日报道，日本执政党自民党及其执政伙伴日本维新会当天就支持修订“安保三文件”的政府草案达成一致，接下来将分别履行党内程序。日本政府预计于今天（…",
     "narrativeAnalysis": {
       "hook": "警惕！高市早苗的“潘多拉魔盒”打开了",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026121833",
-    "platform": "B站",
-    "domain": "政治",
-    "track": "政治",
-    "title": "【时政纪录片】运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实",
-    "author": "央视新闻",
-    "link": "https://www.bilibili.com/video/BV1dYUeztEug",
-    "published": "2026-12-18",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-18"
-    },
-    "contentSummary": "【时政纪录片】运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实",
-    "narrativeAnalysis": {
-      "hook": "【时政纪录片】运筹帷幄谋大势 自信从",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
@@ -265,6 +265,75 @@ window.DATA_INSPIRATION = [
     }
   },
   {
+    "id": "a2026122042",
+    "platform": "法广",
+    "domain": "政治",
+    "track": "政治",
+    "title": "法国多地再度爆发抗议生活成本高涨示威活动 662人被捕 内政部称安保部署成效显著",
+    "author": "REUTERS - Stephanie Lecocq",
+    "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261219-%E6%B3%95%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%86%8D%E5%BA%A6%E7%88%86%E5%8F%91%E6%8A%97%E8%AE%AE%E7%94%9F%E6%B4%BB%E6%88%90%E6%9C%AC%E9%AB%98%E6%B6%A8%E7%A4%BA%E5%A8%81%E6%B4%BB%E5%8A%A8-662%E4%BA%BA%E8%A2%AB%E6%8D%95-%E5%86%85%E6%94%BF%E9%83%A8%E7%A7%B0%E5%AE%89%E4%BF%9D%E9%83%A8%E7%BD%B2%E6%88%90%E6%95%88%E6%98%BE%E8%91%97",
+    "published": "2026-12-20",
+    "intl": 1,
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "法国首都巴黎及其他多座城市周六（12月19日）再度爆发示威活动，抗议生活成本高涨，多地出现警民对峙。法国内政部长努涅斯周六晚间表示，尽管当天局势“极为复杂”，但…",
+    "narrativeAnalysis": {
+      "hook": "法国多地再度爆发抗议生活成本高涨示威",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122043",
+    "platform": "法广",
+    "domain": "政治",
+    "track": "政治",
+    "title": "以色列数千人示威反对新政府 内塔尼亚胡誓言“抗争到底”",
+    "author": "REUTERS - Ronen Zvulun",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261219-%E4%BB%A5%E8%89%B2%E5%88%97%E6%95%B0%E5%8D%83%E4%BA%BA%E7%A4%BA%E5%A8%81%E5%8F%8D%E5%AF%B9%E6%96%B0%E6%94%BF%E5%BA%9C-%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%AA%93%E8%A8%80-%E6%8A%97%E4%BA%89%E5%88%B0%E5%BA%95",
+    "published": "2026-12-20",
+    "intl": 1,
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "以色列前总理内塔尼亚胡的数千名支持者周六（12月19日）晚聚集在特拉维夫，举行示威活动，反对艾森科特领导的新政府。内塔尼亚胡在向示威者发表的信息中誓言，将在街头…",
+    "narrativeAnalysis": {
+      "hook": "以色列数千人示威反对新政府 内塔尼亚",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122044",
+    "platform": "法广",
+    "domain": "政治",
+    "track": "政治",
+    "title": "德国电动汽车购车补贴：约四分之一获补贴汽车来自中国",
+    "author": "REUTERS - Carlos Osorio",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E5%BE%B7%E5%9B%BD%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6%E8%B4%AD%E8%BD%A6%E8%A1%A5%E8%B4%B4-%E7%BA%A6%E5%9B%9B%E5%88%86%E4%B9%8B%E4%B8%80%E8%8E%B7%E8%A1%A5%E8%B4%B4%E6%B1%BD%E8%BD%A6%E6%9D%A5%E8%87%AA%E4%B8%AD%E5%9B%BD",
+    "published": "2026-12-20",
+    "intl": 1,
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "据德国电视一台报道：德国政府针对电动汽车推出的购车补贴，显然也让许多欧洲以外的汽车制造商从中受益。根据一项分析，超过三分之一获得补贴的电动汽车是在欧盟以外生产的…",
+    "narrativeAnalysis": {
+      "hook": "德国电动汽车购车补贴：约四分之一获补",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
     "id": "a2026122018",
     "platform": "法广",
     "domain": "政治",
@@ -282,6 +351,50 @@ window.DATA_INSPIRATION = [
     "contentSummary": "人工智能Claude的开发商Anthropic周五在华尔街收盘时，市值首次突破2万亿美元大关。距离这家公司首次公开募股仅过去一个月。然而就在同一天，据美联社报道…",
     "narrativeAnalysis": {
       "hook": "上市仅一个月，Anthropic市值",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122050",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "宁德时代公布国际专利申请：“功率投切系统中子模块的控制方法、装置、设备及系统” - Sohu",
+    "author": "Sohu",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFhsbTgzY3VMYXd4a0lIZjQwOHdkUjZpUjBSREY2TW5haGRfR0tGNmwxYzV6a1lHZThkTW9qMUZ6TVZvS1hOT3d2Q29DVXluZjJwM1pxYWhZRmF1dHUxTVY4SXZ5ZTlaRnpOX3JCVmQtQ1VCd2IxMk1tc3d0bzFsLVlTazlvaGNQ?oc=5",
+    "published": "2026-12-20",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "宁德时代公布国际专利申请：“功率投切系统中子模块的控制方法、装置、设备及系统” Sohu",
+    "narrativeAnalysis": {
+      "hook": "宁德时代公布国际专利申请：“功率投切",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122051",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "亿纬锂能公布国际专利申请：“缓冲组件及车辆”_公司新闻 - 证券之星",
+    "author": "证券之星",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MR3RQTUI3eFpOZXhNMXdfb3IxLTc2VHlaU2hOdml1TmNNY2Nydk55am9FYm9UQ25lYmZnMTNyOGY2Szg1clkwTjl6ZnRETmswZU50dXJqZEhETGN6ajFFSktB?oc=5",
+    "published": "2026-12-20",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "亿纬锂能公布国际专利申请：“缓冲组件",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
@@ -333,311 +446,330 @@ window.DATA_INSPIRATION = [
     }
   },
   {
-    "id": "a2026122023",
-    "platform": "法广",
-    "domain": "政治",
-    "track": "政治",
-    "title": "美国参议院将调查特朗普如何将美国拖入伊朗战争",
-    "author": "REUTERS - Yves Herman",
-    "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E5%B0%86%E8%B0%83%E6%9F%A5%E7%89%B9%E6%9C%97%E6%99%AE%E5%A6%82%E4%BD%95%E5%B0%86%E7%BE%8E%E5%9B%BD%E6%8B%96%E5%85%A5%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
-    "published": "2026-12-19",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-20"
-    },
-    "contentSummary": "美国参议院外交关系委员会主席周五（12月18日）向路透社表示，他计划就总统特朗普如何将美国拖入对伊朗战争展开调查。",
-    "narrativeAnalysis": {
-      "hook": "美国参议院将调查特朗普如何将美国拖入",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026121936",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-19",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-19"
-    },
-    "contentSummary": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電…",
-    "narrativeAnalysis": {
-      "hook": "《沙丘3》中國首映禮取消，發行方就達",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026121937",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "梁傑財紐約舉殯，數百人出席悼念",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-19",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-19"
-    },
-    "contentSummary": "「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。",
-    "narrativeAnalysis": {
-      "hook": "梁傑財紐約舉殯，數百人出席悼念",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122002",
+    "id": "a2026122008",
     "platform": "媒体报道",
     "domain": "科技",
     "track": "科技",
-    "title": "FDE指南：Anthropic工程师如何把想法变成AI Agent - ThePaper.cn",
-    "author": "ThePaper.cn",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xMWlCcXRUT21pRmJHcnJ2TXhSWTNwLTBsY1doTXRWVjdRSlQyaTVRWUpNcS1pUHJpSVJMNVVsZmt1RTMzRnNBOUxvN3FjblcyLUpXY0lUZnVRN2JZN0hwaQ?oc=5",
+    "title": "AI Agent开发核心：从状态建模到生产交付 - CSDN",
+    "author": "CSDN",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ITlVMUGdNcHFsYldJR1lNTWl0RWR3dG93VlVLcFhYeThBUll0OU0tSUxwajd5Rjk4ZnZyc25XaWRfeV8ya3ZvaXczZmJKUTVSUF8weGVVMF93d0hNRkpB?oc=5",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "FDE指南：Anthropic工程师如何把想法变成AI Agent ThePaper.cn",
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
     "narrativeAnalysis": {
-      "hook": "FDE指南：Anthropic工程师",
+      "hook": "AI Agent开发核心：从状态建模",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122003",
-    "platform": "媒体报道",
-    "domain": "科技",
-    "track": "科技",
-    "title": "谷歌发布Gemini Helium：主打速度与效率的新一代AI大模型 - EXPREVIEW",
-    "author": "EXPREVIEW",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfTmNyWEtfSTdBbkZqeUxtWVFzMXVKREdlZHJiSlUyekotQzBqaW9mS0ZuU0ZER3VQRDljNTZlQnhfUVdZSVhoTE8tc1VuZw?oc=5",
-    "published": "2026-12-19",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-20"
-    },
-    "contentSummary": "谷歌发布Gemini Helium：主打速度与效率的新一代AI大模型 EXPREVIEW",
-    "narrativeAnalysis": {
-      "hook": "谷歌发布Gemini Helium：",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122004",
+    "id": "a2026122014",
     "platform": "InfoQ",
     "domain": "科技",
     "track": "科技",
-    "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+    "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
     "author": "InfoQ中文",
-    "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+    "link": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "过去移动端优先看重用户活跃度、轻视服务成本；但按量计费的 AI 推理 API 让成本成为大头，延迟也难以把控。预先设定单次交互成本和响应等待上限，团队才能自主选…",
+    "contentSummary": "在医疗健康与生命科学领域评估 Agentic AI 供应商，需要在技术创新与监管要求之间取得平衡。",
     "narrativeAnalysis": {
-      "hook": "移动端 AI 的成本与延迟预算：哪些",
+      "hook": "医疗健康与生命科学领域 Agenti",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122005",
+    "id": "a2026122015",
     "platform": "InfoQ",
     "domain": "科技",
     "track": "科技",
-    "title": "利用智能手机传感器构建可靠的远程信息处理管道",
+    "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
     "author": "InfoQ中文",
-    "link": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&utm_medium=article",
+    "link": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "智能手机能够提供大量关于行程的信息，多到令人惊讶，而联网车辆可能会提供额外的信号，例如车速、发动机状态或诊断信息。",
+    "contentSummary": "只有当财务团队能够信任 AI 的输出结果时，AI 才能真正得到应用。而这种信任建立在完善的数据治理、清晰的权责划分之上，并且在所有需要专业判断的环节保留人工参与…",
     "narrativeAnalysis": {
-      "hook": "利用智能手机传感器构建可靠的远程信息",
+      "hook": "从 AI 试点到财务价值：Exped",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122006",
-    "platform": "爱范儿",
+    "id": "a2026122016",
+    "platform": "IT之家",
     "domain": "科技",
     "track": "科技",
-    "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-    "author": "爱范儿",
-    "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/044/632.htm",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上…",
+    "contentSummary": "12 月 19 日消息，万万没想到，程序员还没来得及转行学汽修，AI 已经先学会了。爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给…",
     "narrativeAnalysis": {
-      "hook": "刚刚，ChatGPT「打电话」功能大",
+      "hook": "OpenAI GPT-6.3 Ast",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122007",
-    "platform": "爱范儿",
+    "id": "a2026122019",
+    "platform": "IT之家",
     "domain": "科技",
     "track": "科技",
-    "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-    "author": "爱范儿",
-    "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+    "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/044/630.htm",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精…",
+    "contentSummary": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过…",
     "narrativeAnalysis": {
-      "hook": "Gemini 又上新了，人人可用的新",
+      "hook": "《白银之城》就公测问题致歉并发放补偿",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122009",
+    "id": "a2026122020",
+    "platform": "IT之家",
+    "domain": "科技",
+    "track": "科技",
+    "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/044/628.htm",
+    "published": "2026-12-19",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏…",
+    "narrativeAnalysis": {
+      "hook": "神舟战神 T10 游戏本新增 i7-",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122033",
     "platform": "中新网",
     "domain": "财经",
     "track": "财经",
-    "title": "解读中央经济工作会议：进出口增长如何延续？",
+    "title": "2026中国国际名酒博览会宜宾开幕 白酒产业向C端出发",
     "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751760.shtml",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+    "contentSummary": "中新网宜宾12月19日电 (张新)以“酒都宜宾·和美世界”为主题的2026中国国际名酒博览会19日在宜宾开幕。本届博览会开幕式集中释放一批行业新成果，传递出中国…",
     "narrativeAnalysis": {
-      "hook": "解读中央经济工作会议：进出口增长如何",
+      "hook": "2026中国国际名酒博览会宜宾开幕 ",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122010",
+    "id": "a2026122034",
     "platform": "中新网",
     "domain": "财经",
     "track": "财经",
-    "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
+    "title": "人工智能产业科协在杭州成立",
     "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751747.shtml",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。",
+    "contentSummary": "中新网杭州12月19日电(鲍梦妮)12月19日，全国首个产业科协——人工智能产业科协在杭州成立。",
     "narrativeAnalysis": {
-      "hook": "我国邮政行业保持稳定增长 寄递服务“",
+      "hook": "人工智能产业科协在杭州成立",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122011",
+    "id": "a2026122035",
     "platform": "中新网",
     "domain": "财经",
     "track": "财经",
-    "title": "一纸法案焊死了美国汽车产业创新的门",
+    "title": "第二届辽宁“九九消费季”启动 活动覆盖数九寒天全周期",
     "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751740.shtml",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "关起门来搞保护，等于关上了创新发展的窗口。",
+    "contentSummary": "中新网沈阳12月19日电 (记者 韩宏)第二届辽宁“九九消费季”活动19日在沈阳启动。",
     "narrativeAnalysis": {
-      "hook": "一纸法案焊死了美国汽车产业创新的门",
+      "hook": "第二届辽宁“九九消费季”启动 活动覆",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122012",
+    "id": "a2026122036",
     "platform": "中新网",
     "domain": "财经",
     "track": "财经",
-    "title": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方",
-    "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml",
-    "published": "2026-12-19",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-20"
-    },
-    "contentSummary": "【本期导读】",
-    "narrativeAnalysis": {
-      "hook": "【讲习所·中国与世界】直面世界经济增",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122013",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "中国“消费第一城”挖掘需求增量",
+    "title": "封关运作效果如何？海南自贸港“样板间”里寻答案",
     "author": "中新网·首页",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751549.shtml",
+    "link": "https://www.chinanews.com.cn/aseaninfo/2026/12-19/10751492.shtml",
     "published": "2026-12-19",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "collected": "2026-12-20"
     },
-    "contentSummary": "中国“消费第一城”挖掘需求增量",
+    "contentSummary": "封关运作效果如何？海南自贸港“样板间”里寻答案",
     "narrativeAnalysis": {
-      "hook": "中国“消费第一城”挖掘需求增量",
+      "hook": "封关运作效果如何？海南自贸港“样板间",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122037",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "山东济南以“医”为基筑新城 健康产业链条加速成型",
+    "author": "中新网·首页",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751494.shtml",
+    "published": "2026-12-19",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "山东济南以“医”为基筑新城 健康产业链条加速成型",
+    "narrativeAnalysis": {
+      "hook": "山东济南以“医”为基筑新城 健康产业",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122049",
+    "platform": "中国军网",
+    "domain": "军事",
+    "track": "军事",
+    "title": "任务部队全力做好安置保障和灾后恢复工作",
+    "author": "中国军网",
+    "link": "http://www.81.cn/yw_208727/16506798.html",
+    "published": "2026-12-19",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "任务部队全力做好安置保障和灾后恢复工作",
+    "narrativeAnalysis": {
+      "hook": "任务部队全力做好安置保障和灾后恢复工",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122052",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "阳光电源新提交“MARISTUNE”、“MARISTANK”等4件商标注册申请_商标_经营动态_数据解析 - 证券之星",
+    "author": "证券之星",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02U3l5TEZYSEhRVEZhQUViazVaaXBZbzJDUEsydkNiRTVtcXRqQjNWZTRDOVppeFZnSUhLb1FWM1NNNFFnYmtXenpQU1luNzFNdlctZjBjWEtqa2kzeUk5REJB?oc=5",
+    "published": "2026-12-19",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "阳光电源新提交“MARISTUNE”、“MARISTANK”等4件商标注册申请_商标_经营动态_数据解析 证券之星",
+    "narrativeAnalysis": {
+      "hook": "阳光电源新提交“MARISTUNE”",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122053",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "【视频】宁德时代加持，试驾极狐贝塔T1 - 汽车之家",
+    "author": "汽车之家",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCazRjX3U4cjVpN1Q5VDNDeXVDcklfR2ZwRjJ1c1hVVUtudm16UzdSSDdYSDI1YTZaTVpnaWc3T0FMLVhOSG5Zd21mUjRfZWdHc19ZMWtaM1pHQjg?oc=5",
+    "published": "2026-12-19",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "【视频】宁德时代加持，试驾极狐贝塔T",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122054",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "AION V用宁德时代电池值不值？3个维度讲透+FAQ - 手机新浪网",
+    "author": "手机新浪网",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96MUtuNlBSaDVBWnBWSkM4VjFhQkRNb3V3R3lCU2xGM0NEcUluUmR6NU1UaWoxTnN2MUVka2VFWXJ3SVFKNHlUWlY2U1E3UTVGWW5idjg0N29YbW5KVXRN?oc=5",
+    "published": "2026-12-19",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-20"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "AION V用宁德时代电池值不值？3",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
@@ -752,138 +884,6 @@ window.DATA_INSPIRATION = [
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
-  },
-  {
-    "id": "a2026122030",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "亿纬锂能“实证型储能示范电站”在湖北荆门并网 - 人民网－湖北频道",
-    "author": "人民网－湖北频道",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBTmlvWVpHeXRsS3ZTZFhuMlVhc0R4QlRWM3pBblNVcDczNkRQREVRWV9lZzRRSVk5UEJJaER4ekxJaVFraC1EcV9pa0JNOU16OUJfWDBRNTVRQnBydXBBRUYyWUVUYS1jcGc?oc=5",
-    "published": "2026-12-19",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-20"
-    },
-    "contentSummary": "亿纬锂能“实证型储能示范电站”在湖北荆门并网 人民网－湖北频道",
-    "narrativeAnalysis": {
-      "hook": "亿纬锂能“实证型储能示范电站”在湖北",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122031",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "“再跃百G 长时致远” ——海辰储能200GWh出货达产活动在铜梁举行 - 华龙网",
-    "author": "华龙网",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWHlHaTcyRXJlWk9oSThhNVlsLWlsT0dfTmQyUlk3OGoyeUUyVzhoSTdCSWJKVG41U2tqejYwYVNhTWZNNnVDV1JKNEotVE9SZ1Jyb3A4WTJSU1pHNVFoVVVoQTZmUW1URnJJdWsycGxIcmVXTlJSUzR0T0NXaTVsa3BlT19IVnZWMlNhQw?oc=5",
-    "published": "2026-12-19",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-20"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "“再跃百G 长时致远” ——海辰储能",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122032",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "海辰储能王鹏程：做难而正确的事情 - QQ News",
-    "author": "QQ News",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCb0xZM0lGT2pzSFpfWFdaZ24wTl91UjM2eURscVp5QWlDeDdpV0p2Z0w0eUFiOGM5S1R2bUtvZ1ljc294M1Z0Z3o1WHNwLWw5b2NDLVBR?oc=5",
-    "published": "2026-12-19",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-20"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "海辰储能王鹏程：做难而正确的事情 -",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026121940",
-    "platform": "中国军网",
-    "domain": "军事",
-    "track": "军事",
-    "title": "全军部队把政治整训融入日常抓在经常",
-    "author": "中国军网",
-    "link": "http://www.81.cn/yw_208727/16506793.html",
-    "published": "2026-12-19",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-19"
-    },
-    "contentSummary": "全军部队把政治整训融入日常抓在经常",
-    "narrativeAnalysis": {
-      "hook": "全军部队把政治整训融入日常抓在经常",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026121946",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "埃安i60宁德时代真实续航到底多少？3个维度实测说清+FAQ - 手机新浪网",
-    "author": "手机新浪网",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kcHFkOFllZFM3RmR1TG02Q2xjZkMyZXdtb1daaUlKOFVhdnM2Q2kwSVZZWlNQaWthR1cxV1pZNmRoaXlqZ2dreTFtWGlDLXAxUUk4RU1SOURvYW5WV0J3?oc=5",
-    "published": "2026-12-19",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-19"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "埃安i60宁德时代真实续航到底多少？",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026121947",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "从厦门出发：溥泉资本不单靠“宁王”，百亿资本布局硬科技 - 新浪网",
-    "author": "新浪网",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOXFKYTg4MFhzVURyTlpwRWE1MWxpRFdfbHlZaGluTm1PaGdkcnlDV3dGRnd6SDdCM1dRQmZrazRKYjBISXhsV2t1ZUNxZDZEYjJGa256Z05HM2l3OFdVbkF5cDNEQ0FJSTdubTVWdi1QQWR3cXAwMDZBb3JrLWx1eFdPNTZTQ2x5MzN4dS12ODlnZw?oc=5",
-    "published": "2026-12-19",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-19"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "从厦门出发：溥泉资本不单靠“宁王”，",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
   }
 ];
-window.DATA_INSPIRATION_META = {"updatedAt":"2026-12-20","added":24,"total":40,"tracks":{"政治":8,"军事":8,"科技":8,"财经":8,"储能":8}};
+window.DATA_INSPIRATION_META = {"updatedAt":"2026-12-20","added":21,"total":40,"tracks":{"政治":8,"军事":8,"科技":8,"财经":8,"储能":8}};
