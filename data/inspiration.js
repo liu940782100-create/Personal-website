@@ -265,625 +265,623 @@ window.DATA_INSPIRATION = [
     }
   },
   {
-    "id": "a2026122843",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "特朗普：美國對古巴發動攻擊",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-28",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。",
-    "narrativeAnalysis": {
-      "hook": "特朗普：美國對古巴發動攻擊",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122844",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-28",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
-    "narrativeAnalysis": {
-      "hook": "特朗普稱不會簽署晶片出口管制法案「免",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122845",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-28",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。",
-    "narrativeAnalysis": {
-      "hook": "Nvidia 晶片醜聞：新加坡率先起",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122846",
+    "id": "a2026122917",
     "platform": "法广",
     "domain": "政治",
     "track": "政治",
-    "title": "快讯：特朗普宣布美军对古巴实施了精准打击",
-    "author": "REUTERS - Nathan Howard",
-    "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E5%BF%AB%E8%AE%AF-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E7%BE%8E%E5%86%9B%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%AE%9E%E6%96%BD%E4%BA%86%E7%B2%BE%E5%87%86%E6%89%93%E5%87%BB",
-    "published": "2026-12-28",
+    "title": "特朗普空袭古巴后威胁采取进一步军事行动 哈瓦那宣布与美国断交",
+    "author": "REUTERS - Eric Lee",
+    "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%90%8E%E5%A8%81%E8%83%81%E9%87%87%E5%8F%96%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8-%E5%93%88%E7%93%A6%E9%82%A3%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
+    "published": "2026-12-29",
     "intl": 1,
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "美国总统唐纳德·特朗普周一宣布，美国军队对古巴发动了精确打击，摧毁了该岛的所有进攻性武器。",
+    "contentSummary": "美国总统特朗普周一(12月28日）表示，美军当天凌晨轰炸了古巴首都哈瓦那的军事设施，旨在摧毁无人机及其他武器。特朗普称，这个由共产党执政、长期与美国敌对的国家对…",
     "narrativeAnalysis": {
-      "hook": "快讯：特朗普宣布美军对古巴实施了精准",
+      "hook": "特朗普空袭古巴后威胁采取进一步军事行",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122847",
+    "id": "a2026122918",
     "platform": "法广",
     "domain": "政治",
     "track": "政治",
-    "title": "美剧《咸美顿》中港六市巡演取消 评论忧「一国两制」渐失影响推动「文化之都」",
-    "author": "© 麥燕庭提供",
-    "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261228-%E7%BE%8E%E5%89%A7-%E5%92%B8%E7%BE%8E%E9%A1%BF-%E4%B8%AD%E6%B8%AF%E5%85%AD%E5%B8%82%E5%B7%A1%E6%BC%94%E5%8F%96%E6%B6%88-%E8%AF%84%E8%AE%BA%E5%BF%A7-%E4%B8%80%E5%9B%BD%E4%B8%A4%E5%88%B6-%E6%B8%90%E5%A4%B1%E5%BD%B1%E5%93%8D%E6%8E%A8%E5%8A%A8-%E6%96%87%E5%8C%96%E4%B9%8B%E9%83%BD",
-    "published": "2026-12-28",
+    "title": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
+    "author": "REUTERS - Norlys Perez",
+    "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+    "published": "2026-12-29",
     "intl": 1,
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "以美国开国元勋咸美顿(Alexander Hamilton)一生为主轴来带出建立民主制度历程的百老汇经典音乐剧《咸美顿》(Hamilton，中国内地译作《汉密尔…",
+    "contentSummary": "美国对古巴首都哈瓦那发动军事打击周一(12月28日）遭到国际社会广泛谴责。在中俄要求下，联合国安理会将于周二召开紧急会议；法国总统马克龙谴责美国军事行动违反国际…",
     "narrativeAnalysis": {
-      "hook": "美剧《咸美顿》中港六市巡演取消 评论",
+      "hook": "美国空袭古巴遭国际社会广泛谴责 中俄",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122805",
-    "platform": "媒体报道",
-    "domain": "科技",
-    "track": "科技",
-    "title": "中国空间站有位在轨两年的老员工 智能助手“小航”持续服务五个乘组 - 中华网新闻",
-    "author": "中华网新闻",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tV0NJcE9fcG9ueGFPd05HWDFjQjFSdWluTXRPLXRkanVuRTFadjluQmJBYWw0QklUZDJwRTVCczFydzVId01XYW10Nm1SSEJqTHhLaVBPd1VIWTJra3l0QV9qUEhCNzFEWkFaWF8ta3U?oc=5",
-    "published": "2026-12-28",
+    "id": "a2026122919",
+    "platform": "法广",
+    "domain": "政治",
+    "track": "政治",
+    "title": "美国将中国芯片巨头长鑫存储移出涉军企业名单",
+    "author": "REUTERS - Maxim Shemetov",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261228-%E7%BE%8E%E5%9B%BD%E5%B0%86%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E5%B7%A8%E5%A4%B4%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%E7%A7%BB%E5%87%BA%E6%B6%89%E5%86%9B%E4%BC%81%E4%B8%9A%E5%90%8D%E5%8D%95",
+    "published": "2026-12-29",
+    "intl": 1,
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "contentSummary": "美国国防部周一（12月28日）宣布，将中国存储芯片制造商长鑫存储移出涉嫌协助中国军方的企业名单。正值华盛顿寻求进一步收紧对华先进技术限制之际，这一决定对这家中国…",
     "narrativeAnalysis": {
-      "hook": "中国空间站有位在轨两年的老员工 智能",
+      "hook": "美国将中国芯片巨头长鑫存储移出涉军企",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122806",
-    "platform": "媒体报道",
-    "domain": "科技",
-    "track": "科技",
-    "title": "AI Agent失控风险：当智能体突破安全边界 - Baidu AI Cloud",
-    "author": "Baidu AI Cloud",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uYVVkNmI1Wm5lSGlJQi03ek0zaXpXV1NyQTBpX2hWQVBvTTRFMml4MDR5cUY4WW15bG5McTNOT2VYRHgwY01QMXVxUEIxb21DajdKc1RNTlJmZm8?oc=5",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "AI Agent失控风险：当智能体突",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122807",
-    "platform": "媒体报道",
-    "domain": "科技",
-    "track": "科技",
-    "title": "百洋医药集团联合华为云发布垂直大模型创新平台 - 东方财富",
-    "author": "东方财富",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmRUtUS1ZCc3d6ZE9TTUVrQWZZLWdFa0tPWmMyOVB3MVFjZmdJVDV3aDd3ME5MenMtdTJSSXdLWVoxa3F1Y2gxb2F3S1BIYVRPckhmY3Zpa0xSV2NGQVIwYUhOLTM2UQ?oc=5",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "百洋医药集团联合华为云发布垂直大模型",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122808",
-    "platform": "媒体报道",
-    "domain": "科技",
-    "track": "科技",
-    "title": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 - 新浪财经",
-    "author": "新浪财经",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMmotWlRTZGdNTDdJdDJ4ZmlaNExqenZHRmhxTFM0VDdZNFg1WUFXeWNQYXJCWFhiTHZTcHVtTGxNQ05pLXlPcEY0b2F1MTB4dDdpak9WdE9PZ0FlQW5McFc3Q1J0V2QtanZLblFIVzVLNmlkYThDS0lmVkNyd0E?oc=5",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 新浪财经",
-    "narrativeAnalysis": {
-      "hook": "魅族科技 x DreamGoGo 春",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122815",
+    "id": "a2026122901",
     "platform": "InfoQ",
     "domain": "科技",
     "track": "科技",
-    "title": "AI 时代技术团队独有的人类优势",
+    "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
     "author": "InfoQ中文",
-    "link": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
-    "published": "2026-12-28",
+    "link": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
+    "published": "2026-12-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "在使用 AI 时，我们应当检视自己的假设，并保持好奇心。工作环境、团队心理安全感等因素都会影响技术团队的表现。",
+    "contentSummary": "12 月 17 日，火山引擎 FORCE 原动力大会多模态 AI 应用论坛上，流光见影产品架构师陈国傲分享了一线直播场景里积累的判断。",
     "narrativeAnalysis": {
-      "hook": "AI 时代技术团队独有的人类优势",
+      "hook": "告别传统模式：生成式 AI 如何重构",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122816",
+    "id": "a2026122902",
     "platform": "InfoQ",
     "domain": "科技",
     "track": "科技",
-    "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+    "title": "2026企业级Agent实战案例精选",
     "author": "InfoQ中文",
-    "link": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
-    "published": "2026-12-28",
+    "link": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article",
+    "published": "2026-12-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "分布式追踪项目 Jaeger 维护者在 2026 北美 KubeCon 上宣布推出首个一体化 AI 辅助故障排除与生成式 AI 可观测能力预览版。",
+    "contentSummary": "2026企业级Agent实战案例精选35 篇一线实战复盘，拆解 Agent 从 Demo 到生产的关键技术难题 大厂一线技术专家，深度复盘真实项目 随书附赠20…",
     "narrativeAnalysis": {
-      "hook": "Jaeger 推出链路追踪 AI 辅",
+      "hook": "2026企业级Agent实战案例精选",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122826",
+    "id": "a2026122903",
+    "platform": "IT之家",
+    "domain": "科技",
+    "track": "科技",
+    "title": "三星三防手机 Galaxy XCover 8 渲染图曝光：改用高通芯片、8 年安卓更新",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/048/814.htm",
+    "published": "2026-12-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "IT之家 12 月 29 日消息，科技媒体 SammyGuru 昨日（12 月 28 日）发布博文，分享了一组渲染图，并曝光了三星三防手机 Galaxy XCo…",
+    "narrativeAnalysis": {
+      "hook": "三星三防手机 Galaxy XCov",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122920",
     "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "让技术回到人身边，央视财经《AI创造力之夜》播出",
-    "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755977.shtml",
-    "published": "2026-12-28",
+    "domain": "政治",
+    "track": "政治",
+    "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+    "author": "中新网·国际",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
+    "published": "2026-12-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "12月26日晚，由中央广播电视总台财经节目中心和字节跳动联合打造的《AI创造力之夜》播出。节目通过一个个真实的案例和场景，呈现了AI从服务普通人的日常生活，到协…",
+    "contentSummary": "中新社布鲁塞尔12月28日电 (记者 德永健)在美国对古巴发动军事打击后，欧盟28日呼吁迅速缓和局势，避免军事行动进一步升级。",
     "narrativeAnalysis": {
-      "hook": "让技术回到人身边，央视财经《AI创造",
+      "hook": "欧盟呼吁迅速缓和古巴局势避免军事行动",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122827",
+    "id": "a2026122921",
     "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "A股收评：超3300只个股飘绿，创业板指收涨，沪指、深指收跌",
-    "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755970.shtml",
-    "published": "2026-12-28",
+    "domain": "政治",
+    "track": "政治",
+    "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
+    "author": "中新网·国际",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
+    "published": "2026-12-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "A股收评：不出所料日，超3300只个股飘绿，创业板指收涨，沪指、深指收跌；CPO、光通信概念走强，海运、油气上涨，贵金属、半导体下挫",
+    "contentSummary": "中新社华盛顿12月28日电 (记者 沙晗汀)美国总统特朗普当地时间28日表示，美国军方当天已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目，行动取得“完全成功…",
     "narrativeAnalysis": {
-      "hook": "A股收评：超3300只个股飘绿，创业",
+      "hook": "美国对古巴发动军事行动 特朗普称“完",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122828",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "江苏扬州强化转型举措做强实体经济：推动发展向新、结构转优、质态问效",
-    "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755956.shtml",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "中新网扬州12月28日电 (崔佳明 徐珊珊)28日，中共扬州市委九届二次全体会议在扬州举行。扬州市委书记郑海涛在全会上表示，扬州将强化转型举措、厚植发展优势，推…",
-    "narrativeAnalysis": {
-      "hook": "江苏扬州强化转型举措做强实体经济：推",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122831",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "特朗普称出口管制措施或引发台海军事冲突 中方回应",
-    "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755990.shtml",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "中新网北京12月28日电 (记者 黄钰钦)中国外交部发言人毛宁28日主持例行记者会。",
-    "narrativeAnalysis": {
-      "hook": "特朗普称出口管制措施或引发台海军事冲",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122832",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-    "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "中新网12月28日电 据教育部网站消息，近日，教育部、财政部印发《关于进一步推进义务教育薄弱环节改善与能力提升工作的意见》(以下简称《意见》)，推动各地进一步加…",
-    "narrativeAnalysis": {
-      "hook": "教育部、财政部部署进一步推进义务教育",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122839",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
-    "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/fz/2026/12-28/10755969.shtml",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "中新网12月28日电 据最高人民法院微信公众号消息，为进一步指导各级人民法院依法审理涉金融领域案件，依法惩治违法犯罪，妥善化解矛盾纠纷，不断筑牢金融安全法治屏障…",
-    "narrativeAnalysis": {
-      "hook": "涉非法经营犯罪、上市公司退市等 最高",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122850",
+    "id": "a2026122925",
     "platform": "中新网",
     "domain": "军事",
     "track": "军事",
-    "title": "特朗普称对古巴无人机和导弹项目发动打击",
+    "title": "普京：俄导弹因技术故障侵入芬兰领空",
     "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755976.shtml",
-    "published": "2026-12-28",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml",
+    "published": "2026-12-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "新华社快讯：美国总统特朗普称对古巴无人机和导弹项目发动打击。",
+    "contentSummary": "中新社莫斯科12月28日电 俄罗斯总统普京28日对俄媒表示，他当天与芬兰总统斯图布进行了通话，讨论了本月23日一枚俄罗斯导弹侵入芬兰领空并落在芬兰境内事件。",
     "narrativeAnalysis": {
-      "hook": "特朗普称对古巴无人机和导弹项目发动打",
+      "hook": "普京：俄导弹因技术故障侵入芬兰领空",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122851",
+    "id": "a2026122926",
     "platform": "中新网",
     "domain": "军事",
     "track": "军事",
-    "title": "特朗普称古巴所有进攻性武器均被摧毁",
+    "title": "在青河县感受边境小城的“热”雪沸腾",
     "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755975.shtml",
-    "published": "2026-12-28",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756335.shtml",
+    "published": "2026-12-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "新华社快讯：美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。",
+    "contentSummary": "热雪新疆e起来·冰雪丝路向未来丨在青河县感受边境小城的“热”雪沸腾",
     "narrativeAnalysis": {
-      "hook": "特朗普称古巴所有进攻性武器均被摧毁",
+      "hook": "在青河县感受边境小城的“热”雪沸腾",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122852",
+    "id": "a2026122927",
     "platform": "中新网",
     "domain": "军事",
     "track": "军事",
-    "title": "特朗普称已摧毁哈瓦那港的军事设施和海军造船厂",
+    "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
     "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755974.shtml",
-    "published": "2026-12-28",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
+    "published": "2026-12-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "新华社快讯：特朗普称已摧毁哈瓦那港的军事设施和海军造船厂。",
+    "contentSummary": "据日本《每日新闻》12月28日报道，日本政府正在全国范围内推进用于储存枪弹、导弹等的弹药库扩建工作。",
     "narrativeAnalysis": {
-      "hook": "特朗普称已摧毁哈瓦那港的军事设施和海",
+      "hook": "闪评 | 日本在全国范围增建弹药库 ",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122858",
-    "platform": "北极星储能网",
-    "domain": "储能",
-    "track": "储能",
-    "title": "卫蓝新能源完成约20亿元Pre-IPO轮融资",
-    "author": "北极星储能网",
-    "link": "https://news.bjx.com.cn/html/20261228/1525684.shtml",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "卫蓝新能源完成约20亿元Pre-IPO轮融资",
-    "narrativeAnalysis": {
-      "hook": "卫蓝新能源完成约20亿元Pre-IP",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122859",
-    "platform": "北极星储能网",
-    "domain": "储能",
-    "track": "储能",
-    "title": "陕西抽水蓄能容量电价476元/kW·年、按6h折算，纳入系统运行费回收",
-    "author": "北极星储能网",
-    "link": "https://news.bjx.com.cn/html/20261228/1525712.shtml",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "陕西抽水蓄能容量电价476元/kW·年、按6h折算，纳入系统运行费回收",
-    "narrativeAnalysis": {
-      "hook": "陕西抽水蓄能容量电价476元/kW·",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122860",
-    "platform": "北极星储能网",
-    "domain": "储能",
-    "track": "储能",
-    "title": "签订储能虚假合同、虚增营收！上市公司遭处罚！",
-    "author": "北极星储能网",
-    "link": "https://news.bjx.com.cn/html/20261228/1525714.shtml",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "签订储能虚假合同、虚增营收！上市公司遭处罚！",
-    "narrativeAnalysis": {
-      "hook": "签订储能虚假合同、虚增营收！上市公司",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122861",
+    "id": "a2026122933",
     "platform": "媒体报道",
     "domain": "储能",
     "track": "储能",
-    "title": "不造电芯的系统架构派 vs 电芯垂直整合派：华为、阳光、特斯拉、比亚迪储能工程对比 - CSDN",
-    "author": "CSDN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JNGctX2hxeDdGT2hFZzFWeU1zOFBBTTZDYlhpUkkzaWRiM09iemw3R3EweEh0eV96c0d4T2VvWDVaUjBkdm5sUHV1QWNrTmpCSnJSc1h4MkhzT05LVlE?oc=5",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "不造电芯的系统架构派 vs 电芯垂直整合派：华为、阳光、特斯拉、比亚迪储能工程对比 CSDN",
-    "narrativeAnalysis": {
-      "hook": "不造电芯的系统架构派 vs 电芯垂直",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122862",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "阳光电源新提交“SUNGROW”商标注册申请_商标_经营动态_数据解析 - 证券之星",
+    "title": "12月28日光伏ETF汇添富基金份额增加400万份，重仓股特变电工、隆基绿能、阳光电源_基金提醒_雷达 - 证券之星",
     "author": "证券之星",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uR1RfU2NFNVJkWVJGMXpSVkJfRXZlei1Iam9lSDdObkU3TTRxRjVsdkVxdUdvTE9VcDR0SldBTTVpYmtkWU45VDNDeklVN3hqYldVLTdtc3BwN19vNnJzX1N3?oc=5",
-    "published": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbnB5R1djeENROUVzTGVzU1lxWFhpVjZqZjlvRGxaT1JWOGs0RGVwSUE3TVJTOG5zeXhnZGdwVDhtcHpPZTAzVlVwZ2dDd3ZUbHNSYWxSWk4yOHJhNzJZN2RR?oc=5",
+    "published": "2026-12-29",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "contentSummary": "12月28日光伏ETF汇添富基金份额增加400万份，重仓股特变电工、隆基绿能、阳光电源_基金提醒_雷达 证券之星",
     "narrativeAnalysis": {
-      "hook": "阳光电源新提交“SUNGROW”商标",
+      "hook": "12月28日光伏ETF汇添富基金份额",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122863",
+    "id": "a2026122934",
     "platform": "媒体报道",
     "domain": "储能",
     "track": "储能",
-    "title": "园区光储解决方案哪家好：四条评价标准、实测数据与五个误区 - 碳索储能网",
+    "title": "【视频】不到10万就配宁德时代2C超充现在物流车都这么卷了吗 - 汽车之家",
+    "author": "汽车之家",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kaWlKTDN5QXRsXzZaOWNsakZkLUc2cnl2dVRMZ18ySUNUcGpYS05yLW8tOVlvd21PWm56UGV6OWkyVHZWZFBHSHNJLXJMVjdnVk8zZ2FWUnBxNEk?oc=5",
+    "published": "2026-12-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "【视频】不到10万就配宁德时代2C超",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122935",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "天赐材料锁定 宁德时代225万吨电解液长协 - 东方财富",
+    "author": "东方财富",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6RWZxMWlZbUkzYTVON3FMeDBQMlVPV3BnNjdib000ZTFkYWN6cHVpbUYxYUpFX016Tk5hS2xmSXFOOGt2X1U1OWxLR0NKNzNTMVI0ejJSNURta2puU3cxaA?oc=5",
+    "published": "2026-12-29",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "天赐材料锁定 宁德时代225万吨电解",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122904",
+    "platform": "媒体报道",
+    "domain": "科技",
+    "track": "科技",
+    "title": "OPPO小布用户规模已达2.4亿 个人智能体名列前茅 - 搜狐网",
+    "author": "搜狐网",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnMxblVoekxLWXFna04wSzNVRFgwa2ExR2NHcXdoaTcxZDFkUFJ1ZTdpa0ZBbnFsZjVuYXFYVVIwVG1nY1NmanJxazIyaWdNMFdIcE91MnZlNDFtcW5xZU9MaTdGS0otSHhEaE5xdy00SU5kMlVWUDlQVVozQ2o4bmZLUENUYXRv?oc=5",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "OPPO小布用户规模已达2.4亿 个",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122905",
+    "platform": "媒体报道",
+    "domain": "科技",
+    "track": "科技",
+    "title": "罗格开源国际税大模型发布，探索专业智能新范式 - 同花顺财经",
+    "author": "同花顺财经",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YbE5PSTZVdU9DVUFReDB5MG5hOHJaUURaRFROMDR1ai1qMW4zOHg4eXVWRXlxZThfRTlzWTNSVzhPeS1aZXZyTVRpUFA4a1RHTExfaDB3cE9DVzN5T3BWNA?oc=5",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "罗格开源国际税大模型发布，探索专业智",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122906",
+    "platform": "媒体报道",
+    "domain": "科技",
+    "track": "科技",
+    "title": "摩尔线程(688795.SH)拟发布应用于AI大模型训练、推理等场景的新产品 提供者 智通财经 - 英为财情 Investing.com",
+    "author": "英为财情 Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YYzVQajlsbVdza2lpSG1MVTVRTFZnSS1MVTJ5US0zb05QVXNJb3ZiTU1FS3RLYzlhODFuU0R1SHhjOHFIcnRhQ2lEMUwwWUNFREo2SjZ5eWREdVVNaG10YWsyeXVXNmphb2lWX3JDdlI?oc=5",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "摩尔线程(688795.SH)拟发布应用于AI大模型训练、推理等场景的新产品 提供者 智通财经 英为财情 Investing.com",
+    "narrativeAnalysis": {
+      "hook": "摩尔线程(688795.SH)拟发布",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122909",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "我国冬季旅游市场南北两旺",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-28/10756327.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "央视网消息(新闻联播)：我国南北纬度跨度大，气候类型丰富。这个冬天，北上追雪、南下避寒的游客，让今年冬季旅游市场呈现“南北两旺、双向奔赴”的特征。",
+    "narrativeAnalysis": {
+      "hook": "我国冬季旅游市场南北两旺",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122910",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "财经老王丨我们的2026：两个字读懂中国经济",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-28/10756326.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "2026年是“十五五”开局之年。回顾这一年，记者最大的感受就是两个字——向新。",
+    "narrativeAnalysis": {
+      "hook": "财经老王丨我们的2026：两个字读懂",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122911",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "2026中国经济回眸｜激发“进”的动能",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-28/10756325.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "观察当前我国经济，既要看增长速度，也要看动能和结构。",
+    "narrativeAnalysis": {
+      "hook": "2026中国经济回眸｜激发“进”的动",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122912",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "马来亚银行新加坡网上银行平台遭网络攻击 约1160名客户受影响",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756258.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "中新网吉隆坡12月28日电 (记者 刘育英)据马新社28日报道，马来亚银行在新加坡的网上银行平台遭遇网络安全事件，约1160名客户受到影响，其中138名客户账户…",
+    "narrativeAnalysis": {
+      "hook": "马来亚银行新加坡网上银行平台遭网络攻",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122913",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "明年起我国将调整部分商品关税税率税目",
+    "author": "中新网·首页",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-28/10756053.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "明年起我国将调整部分商品关税税率税目",
+    "narrativeAnalysis": {
+      "hook": "明年起我国将调整部分商品关税税率税目",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122914",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "从“卖全球”到“立全球” 中国消费品牌出海迎关键进阶",
+    "author": "中新网·首页",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-28/10756008.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "从“卖全球”到“立全球” 中国消费品牌出海迎关键进阶",
+    "narrativeAnalysis": {
+      "hook": "从“卖全球”到“立全球” 中国消费品",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122936",
+    "platform": "北极星储能网",
+    "domain": "储能",
+    "track": "储能",
+    "title": "0.8206-0.821元/Wh！山西晋中300MW/600MWh储能项目EPC中标候选人公示",
+    "author": "北极星储能网",
+    "link": "https://news.bjx.com.cn/html/20261228/1525701.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "0.8206-0.821元/Wh！山西晋中300MW/600MWh储能项目EPC中标候选人公示",
+    "narrativeAnalysis": {
+      "hook": "0.8206-0.821元/Wh！山",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122937",
+    "platform": "北极星储能网",
+    "domain": "储能",
+    "track": "储能",
+    "title": "1.034-1.08元/Wh！河北张家口200MW/800MWh构网型储能项目EPC中标候选人公示",
+    "author": "北极星储能网",
+    "link": "https://news.bjx.com.cn/html/20261228/1525721.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "1.034-1.08元/Wh！河北张家口200MW/800MWh构网型储能项目EPC中标候选人公示",
+    "narrativeAnalysis": {
+      "hook": "1.034-1.08元/Wh！河北张",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122938",
+    "platform": "北极星储能网",
+    "domain": "储能",
+    "track": "储能",
+    "title": "1.05-1.1元/Wh！贵州六盘水500MW/1GWh储能项目EPC中标候选人公示",
+    "author": "北极星储能网",
+    "link": "https://news.bjx.com.cn/html/20261228/1525709.shtml",
+    "published": "2026-12-28",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2026-12-29"
+    },
+    "contentSummary": "1.05-1.1元/Wh！贵州六盘水500MW/1GWh储能项目EPC中标候选人公示",
+    "narrativeAnalysis": {
+      "hook": "1.05-1.1元/Wh！贵州六盘水",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2026122939",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "阳光电源再刷记录！10天极速并网 600MWh高海拔最大构网型独立储能 - 碳索储能网",
     "author": "碳索储能网",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCelp3RWlBQmJBSy0xWHY2dXF2NnhKWUVQc3FkS3BHOXRvMDUxcEo0ZjNSWDB4d2QyWkI2THRPLWp0LWpaYUZQSXpEXzFmN3ZRMGVOa1NpRnNNN0h6UlBlNQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1aFNZSkQzV2VmbU5CSmY5dVBQZEk0X1BEb3F1b0swd1Y0Y0tMX2k2eXB2MEdnR3hQOTZyeEJSbmJ5OU1uMFZPTEs0TWVtbFpzOFh3c0RaZDZtNWRHUWV6OA?oc=5",
     "published": "2026-12-28",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "contentSummary": "阳光电源再刷记录！10天极速并网 600MWh高海拔最大构网型独立储能 碳索储能网",
     "narrativeAnalysis": {
-      "hook": "园区光储解决方案哪家好：四条评价标准",
+      "hook": "阳光电源再刷记录！10天极速并网 6",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2026122864",
+    "id": "a2026122940",
     "platform": "媒体报道",
     "domain": "储能",
     "track": "储能",
-    "title": "华为与阳光逆变器技术路线有何不同？全生命周期OPEX审计逻辑分析 - CSDN",
-    "author": "CSDN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aazViRGlJSlU1eExNcG1QblcwWVBuWS1UeHVlQ1VqVzVVdzV4emdsc21uTWZYSHZLNnBDbC1EcURDdjJMSmczT1BqSGc3T3prLWlUdzNpTTNCNUQyRUE?oc=5",
+    "title": "储能「周事迹」：涉及阳光电源/瑞浦兰钧/海博思创/宁德时代/南网储能/派能/正泰/利星能/东方日升/亿兰科/汇川技术/迈格瑞能/驰库能源等！ - 国际储能网",
+    "author": "国际储能网",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zNjktX1dfWVVWXzhvUmFPbW5hQm5YYk8teVdfZXRzVlZLSU55anV0bjJiRkdJU1IzSzhNUU4ya3ZGaUxOa0VvRTBqVEppcktCU0tSWTg1aEVqVmNwMXJyakJB?oc=5",
     "published": "2026-12-28",
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2026-12-28"
+      "collected": "2026-12-29"
     },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "contentSummary": "储能「周事迹」：涉及阳光电源/瑞浦兰钧/海博思创/宁德时代/南网储能/派能/正泰/利星能/东方日升/亿兰科/汇川技术/迈格瑞能/驰库能源等！ 国际储能网",
     "narrativeAnalysis": {
-      "hook": "华为与阳光逆变器技术路线有何不同？全",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2026122865",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "宁德时代起诉美国国防部，多家美国企业已放弃合作 - 新浪网",
-    "author": "新浪网",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ybm4zdzNhekNTRTJlc3V5LXF3ZUJvXzFCVVFLdldpWGFYU2x3MWIwZ3U4ckNEeDMtTjhsYTRMdmF3VUZtYVotZE9WMHBZRHNxNllCMVpHcFZvQnVqaDdUTS13N3ZzNEhJZmpWRERINmFiQQ?oc=5",
-    "published": "2026-12-28",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2026-12-28"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "宁德时代起诉美国国防部，多家美国企业",
+      "hook": "储能「周事迹」：涉及阳光电源/瑞浦兰",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   }
 ];
-window.DATA_INSPIRATION_META = {"updatedAt":"2026-12-28","added":29,"total":40,"tracks":{"政治":8,"科技":8,"财经":8,"军事":8,"储能":8}};
+window.DATA_INSPIRATION_META = {"updatedAt":"2026-12-29","added":28,"total":40,"tracks":{"政治":8,"科技":8,"财经":8,"军事":8,"储能":8}};
