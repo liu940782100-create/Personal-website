@@ -243,115 +243,598 @@ window.DATA_INSPIRATION = [
     }
   },
   {
-    "id": "a2027010244",
+    "id": "a2027010317",
     "platform": "BBC中文",
     "domain": "政治",
     "track": "政治",
-    "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
+    "title": "「炸彈之母」是什麼？這種美國武器的威力有多大？",
     "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2027-01-02",
+    "link": "https://www.bbc.com/zhongwen/articles/ckeqqg85vwq8o/trad?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-03",
     "intl": 1,
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2027-01-02"
+      "collected": "2027-01-03"
     },
-    "contentSummary": "美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。",
+    "contentSummary": "美軍首度對伊朗動用被稱為「炸彈之母」的巨型炸彈。這款威力驚人的非核武器有何特點？為何美軍選擇用它轟炸伊朗法西島？",
     "narrativeAnalysis": {
-      "hook": "美國和以色列再度攻擊伊朗：中東戰火重",
+      "hook": "「炸彈之母」是什麼？這種美國武器的威",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2027010245",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2027-01-02",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國國會前幾天，特朗普對古巴和伊朗發動了大規模軍事行動。",
-    "narrativeAnalysis": {
-      "hook": "特朗普重燃伊朗戰火，與國會的政治較量",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010246",
-    "platform": "BBC中文",
-    "domain": "政治",
-    "track": "政治",
-    "title": "美國以色列大規模攻擊伊朗 哈梅內伊下落未明特朗普稱或已身亡",
-    "author": "BBC中文",
-    "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
-    "published": "2027-01-02",
-    "intl": 1,
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "美國和以色列對伊朗發動新一輪大規模軍事攻擊，特朗普稱軍事行動遠未結束。伊朗已展開反擊，多個中東國家受到波及。",
-    "narrativeAnalysis": {
-      "hook": "美國以色列大規模攻擊伊朗 哈梅內伊下",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010247",
+    "id": "a2027010318",
     "platform": "法广",
     "domain": "政治",
     "track": "政治",
-    "title": "中国电动飞机取得的突破，震动了全球航空业",
-    "author": "法广",
-    "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20270101-%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%A3%9E%E6%9C%BA%E5%8F%96%E5%BE%97%E7%9A%84%E7%AA%81%E7%A0%B4%EF%BC%8C%E9%9C%87%E5%8A%A8%E4%BA%86%E5%85%A8%E7%90%83%E8%88%AA%E7%A9%BA%E4%B8%9A",
-    "published": "2027-01-02",
+    "title": "消息人士披露伊朗已制定好对策：若哈梅内伊身亡，伊朗安全高层准备接掌战时领导权",
+    "author": "© via REUTERS - Hamed Jafarnejad",
+    "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20270102-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E6%8A%AB%E9%9C%B2%E4%BC%8A%E6%9C%97%E5%B7%B2%E5%88%B6%E5%AE%9A%E5%A5%BD%E5%AF%B9%E7%AD%96-%E8%8B%A5%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%BC%8A%E6%9C%97%E5%AE%89%E5%85%A8%E9%AB%98%E5%B1%82%E5%87%86%E5%A4%87%E6%8E%A5%E6%8E%8C%E6%88%98%E6%97%B6%E9%A2%86%E5%AF%BC%E6%9D%83",
+    "published": "2027-01-03",
     "intl": 1,
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2027-01-02"
+      "collected": "2027-01-03"
     },
-    "contentSummary": "法国世界报指出，11月14日，中国商飞（Comac）研发的CE-25A纯电动客机首次完成载人飞行。中国电动飞机取得的突破震动了全球航空业，但中国电动飞机的商业前…",
+    "contentSummary": "路透独家消息称，三名伊朗高级消息人士表示，如果确认穆杰塔巴·哈梅内伊（Mojtaba Khamenei）已身亡，一个由高级安全官员组成、运作高度保密的领导团体将…",
     "narrativeAnalysis": {
-      "hook": "中国电动飞机取得的突破，震动了全球航",
+      "hook": "消息人士披露伊朗已制定好对策：若哈梅",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
   },
   {
-    "id": "a2027010248",
+    "id": "a2027010319",
     "platform": "法广",
     "domain": "政治",
     "track": "政治",
-    "title": "罗马教宗新年元旦弥撒和他对人工智能的立场",
-    "author": "法广",
-    "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20270101-%E7%BD%97%E9%A9%AC%E6%95%99%E5%AE%97%E6%96%B0%E5%B9%B4%E5%85%83%E6%97%A6%E5%BC%A5%E6%92%92%E5%92%8C%E4%BB%96%E5%AF%B9%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E7%AB%8B%E5%9C%BA",
-    "published": "2027-01-02",
+    "title": "美以领导人均称：伊朗最高领袖哈梅内伊已身亡",
+    "author": "© Alex Brandon / AP Photo",
+    "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20270102-%E7%BE%8E%E4%BB%A5%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%9D%87%E7%A7%B0-%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E5%B7%B2%E8%BA%AB%E4%BA%A1",
+    "published": "2027-01-03",
     "intl": 1,
     "metrics": {
       "likes": 0,
       "comments": 0,
-      "collected": "2027-01-02"
+      "collected": "2027-01-03"
     },
-    "contentSummary": "罗马天主教教宗良十四世（Pope Leo XIV）2027年1月1日主持元旦弥撒时呼吁不要“崇拜权力”，无论是追求支配地位或科技进步，都无法满足人类对于和平与自…",
+    "contentSummary": "美国总统特朗普和以色列总理艾森科特周六（1月2日）宣布，伊朗最高领袖穆杰塔巴·哈梅内伊（Mojtaba Khamenei）在美国和以色列对伊朗发动的新一轮空袭中…",
     "narrativeAnalysis": {
-      "hook": "罗马教宗新年元旦弥撒和他对人工智能的",
+      "hook": "美以领导人均称：伊朗最高领袖哈梅内伊",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010320",
+    "platform": "法广",
+    "domain": "政治",
+    "track": "政治",
+    "title": "美参联会议主席：已对伊朗境内1000多个目标实施打击",
+    "author": "© 美联社图片",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E7%BE%8E%E5%8F%82%E8%81%94%E4%BC%9A%E8%AE%AE%E4%B8%BB%E5%B8%AD-%E5%B7%B2%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A2%83%E5%86%851000%E5%A4%9A%E4%B8%AA%E7%9B%AE%E6%A0%87%E5%AE%9E%E6%96%BD%E6%89%93%E5%87%BB",
+    "published": "2027-01-03",
+    "intl": 1,
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "美国参谋长联席会议主席凯恩（Dan Caine）周六在佛罗里达州海湖庄园举行的新闻发布会上介绍称，自“真正联盟行动”开始以来，美军已对伊朗境内的1000多个目标…",
+    "narrativeAnalysis": {
+      "hook": "美参联会议主席：已对伊朗境内1000",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010309",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "特稿丨以开放促发展 以合作谋共赢——RCEP生效五周年激活区域经济新动能",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2027/01-03/10759134.shtml",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "新华社曼谷1月1日电 特稿｜以开放促发展 以合作谋共赢——RCEP生效五周年激活区域经济新动能",
+    "narrativeAnalysis": {
+      "hook": "特稿丨以开放促发展 以合作谋共赢——",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010310",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "从集装箱到小生意 义乌新年第一单藏着市场新动向",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2027/01-03/10759133.shtml",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "新年伊始，从线上直播间到线下车间产线，一家家企业的一笔笔“第一单”装着普通人的新年盼头，也映照出开年中国的暖意与活力。就在今天，各地客商、游客汇聚义乌，在商贸城…",
+    "narrativeAnalysis": {
+      "hook": "从集装箱到小生意 义乌新年第一单藏着",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010321",
+    "platform": "中新网",
+    "domain": "政治",
+    "track": "政治",
+    "title": "“赤裸裸的保护主义” 美国对华汽车禁令将反噬自身",
+    "author": "中新网·国际",
+    "link": "https://www.chinanews.com.cn/gj/2027/01-03/10759136.shtml",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "美国总统特朗普近日签署《2026年网联汽车安全法案》。根据该法案，自2027年起，与中国相关的机动车及相关软件将被禁止进入美国市场，禁令期限长达15年且可延长。",
+    "narrativeAnalysis": {
+      "hook": "“赤裸裸的保护主义” 美国对华汽车禁",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010333",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "缤果Pro宁德版值不值？5.98万起换装宁德时代电芯，四版本选购结论一次说清 - 新浪网",
+    "author": "新浪网",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaNWFzMDAyR2FtaTBSc0Ffd01GNXpUTFFxVEJENElOYTgzcGMyWHhNVGs5cGZiRnJNZzUtTTE1LVVjR29PUnpoUllnWlYtaG0zVUlqbnFob2NfRUN0M3UyZjhBVFpsQ0tlQVNjNzVKQzdMUQ?oc=5",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "缤果Pro宁德版值不值？5.98万起换装宁德时代电芯，四版本选购结论一次说清 新浪网",
+    "narrativeAnalysis": {
+      "hook": "缤果Pro宁德版值不值？5.98万起",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010334",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "宁德时代公布国际专利申请：“正极活性材料及其制备方法、电池单体、二次电池和用电装置” - 搜狐网",
+    "author": "搜狐网",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGVSSW1uVTlyQXpOd3A3ZWN2OUdYRkxja21GYzFiMDRpVlNjUXRpZ0RueHJRaVJVSW9EMms2TFI5bFdRVWpObl9CQzBQejZJS0NNNGx1WXp4Y1NsN3hpc1ItWkdwSXRtaVhFS01sSGY4eFhYbEJWNDJLRW5Fa1BOYTVJbXRaYXNW?oc=5",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "宁德时代公布国际专利申请：“正极活性材料及其制备方法、电池单体、二次电池和用电装置” 搜狐网",
+    "narrativeAnalysis": {
+      "hook": "宁德时代公布国际专利申请：“正极活性",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010335",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "AION i60宁德时代真实续航虚标吗？3个维度实测说清+FAQ - 新浪网",
+    "author": "新浪网",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QQUlCOTRFMzNaVDgtTFZ5eEJqdHFxZmJqT3RZM0g5dURKUHNRa1FzRDNEYkRKT2J5bkFOOXphTVExY1BhNkdaQ3JrcDVyM1lCT1RnRk90Z1B2OWhqQ012Tmc5a3JtR003SVNIaVkxZ0Jtdw?oc=5",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "AION i60宁德时代真实续航虚标",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010336",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "亿纬锂能公布国际专利申请：“热管理方法、系统及电池模组” - 搜狐网",
+    "author": "搜狐网",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTlpjMkdvOXczTE9vbURGb1RYak9pdUk1eDRmaGVrWVFZWHZPS29rSE5QVjRqVGpBWWpaVzV6QXNFbzViWVR2VTl1VzVRaDl4VE95bkJsc05fbXZQZVdrSmFLdVRyVEhORVJBeWkySURRdUhCR2oxQzdSc0dhSDktVk5VM2JMSmd4?oc=5",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "亿纬锂能公布国际专利申请：“热管理方",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010337",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "亿纬锂能公布国际专利申请：“储能电站的控制方法、设备及存储介质” - 搜狐网",
+    "author": "搜狐网",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHZOUDRtbFNQUDFzeDlBN0ljbW1EYVlYb3ZtN2Y5Y0N5Nlp2OHpUR2FPSUo2dWctMTQ3ZVZkU29EVVFhUGJRYW0zdUJ5NGxiRFZtUkZwN0JOLUhEbXFvZ05RUVBsaDZTc0tzYU5ld3YxMHlSSm8wTm9hWjJ6a0w5Z3hVR0xKZFhL?oc=5",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "亿纬锂能公布国际专利申请：“储能电站",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010338",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "亿纬锂能公布国际专利申请：“冷却组件、电池包及用电设备” - 搜狐网",
+    "author": "搜狐网",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUxPcTFZLTV1TFI2aHBSX3k3ZE9zSlJNNTlpSXBPdmZTdlFMWXV5MDZaa0RPZ283Q0hzNlpCZ2dqZ1llWFpvRktFbU81bVZOT29oNVNjODFOOW03OHhGT1NiaDNwZ2JPV0VmVFcwbjZHMU5uXzdlRl82V09WTEctSnZ0M3VKSVpR?oc=5",
+    "published": "2027-01-03",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
+    "narrativeAnalysis": {
+      "hook": "亿纬锂能公布国际专利申请：“冷却组件",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010301",
+    "platform": "媒体报道",
+    "domain": "科技",
+    "track": "科技",
+    "title": "新一代AI大模型发布：技术突破、应用场景与行业影响深度解析 - Baidu AI Cloud",
+    "author": "Baidu AI Cloud",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MSzVSMEIzVUJXX1Y2bkU5SURreFVEQTBNRUNrSXBDQnV5RjBfRGVKekFEdDlmSkhMS3VjbGpfVEgzUnhhRWo4WXMzVVk1UEVzbXl5UFo3ZXFHX1E?oc=5",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "新一代AI大模型发布：技术突破、应用场景与行业影响深度解析 Baidu AI Cloud",
+    "narrativeAnalysis": {
+      "hook": "新一代AI大模型发布：技术突破、应用",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010302",
+    "platform": "媒体报道",
+    "domain": "科技",
+    "track": "科技",
+    "title": "新一代AI大模型K3.1 Pro发布：性能突破与架构创新解析 - Baidu AI Cloud",
+    "author": "Baidu AI Cloud",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lVWhtd2daYzQ3MFNudXNaRnV1WmZkZ3BJTzEzYzU3R3o3QVlWLVVpNUNobE5vVFNXVlowY2liTl9JVVRUYl96MWVNYXA0enJnUHdoUER3aWQyM2c?oc=5",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "新一代AI大模型K3.1 Pro发布：性能突破与架构创新解析 Baidu AI Cloud",
+    "narrativeAnalysis": {
+      "hook": "新一代AI大模型K3.1 Pro发布",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010303",
+    "platform": "IT之家",
+    "domain": "科技",
+    "track": "科技",
+    "title": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/051/009.htm",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。…",
+    "narrativeAnalysis": {
+      "hook": "科学家自认研究速度不及 AI：Ope",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010304",
+    "platform": "IT之家",
+    "domain": "科技",
+    "track": "科技",
+    "title": "从聊天信息到手机定位，Anthropic 因 Claude 数据外传再遭集体诉讼",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/051/006.htm",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，两名用户向美国加州北区联邦地区法院提起拟议集体诉讼，指控 Anthropic 长期未经用户知情同意，向第…",
+    "narrativeAnalysis": {
+      "hook": "从聊天信息到手机定位，Anthrop",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010305",
+    "platform": "IT之家",
+    "domain": "科技",
+    "track": "科技",
+    "title": "用户反馈 Win11“挖矿”木马潜伏 817 天、重装系统也没能清掉，微软社区早有同类报告",
+    "author": "IT之家",
+    "link": "https://www.ithome.com/1/051/000.htm",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "IT之家 1 月 2 日消息，Reddit 用户 magnanimous 于 2026 年 12 月 31 日在 Windows11 板块发帖称，他在自己的笔记…",
+    "narrativeAnalysis": {
+      "hook": "用户反馈 Win11“挖矿”木马潜伏",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010306",
+    "platform": "中新网",
+    "domain": "科技",
+    "track": "科技",
+    "title": "香港导演唐季礼：AI时代更要产出能打动人、有艺术水准的内容",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/dwq/2027/01-02/10759105.shtml",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "中新社香港1月2日电 (记者 刘玥晴)“AI(人工智能)科技越进步、越方便，市场和受众对创作者综合素养的要求就越严格；在AI时代，我们更要产出能打动人的、有艺术…",
+    "narrativeAnalysis": {
+      "hook": "香港导演唐季礼：AI时代更要产出能打",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010311",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "连续多月保持两位数增长 我国区域外贸成绩亮眼",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759107.shtml",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "海关最新统计显示，2026年前11个月，黄河流域九省区进出口总值6.99万亿元，已超2025年全年黄河流域外贸规模，同比增长19.3%，占全国外贸进出口总值达1…",
+    "narrativeAnalysis": {
+      "hook": "连续多月保持两位数增长 我国区域外贸",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010312",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "大江南北热闹庆新年 焕新、上新为假日游玩添新意、假日消费添活力",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759126.shtml",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "央视网消息：新年第一天，四川德阳广汉迎来大客流，三星堆博物馆依托古蜀文明资源，推出一批沉浸式文化体验新项目。当地还跳出博物馆单点打卡模式，串联老城街巷、非遗点位…",
+    "narrativeAnalysis": {
+      "hook": "大江南北热闹庆新年 焕新、上新为假日",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010316",
+    "platform": "中新网",
+    "domain": "财经",
+    "track": "财经",
+    "title": "意大利厂长扎根中国 牵起产业合作新纽带",
+    "author": "中新网·财经",
+    "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759094.shtml",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "中新网嘉兴1月2日电(奚金燕 蓝伊旎)2027年新年伊始，意大利北部山区又添了新雪，而远在中国浙江嘉兴，仍是一派温润景致。从阿尔卑斯山麓到嘉兴南湖之畔，意大利厂…",
+    "narrativeAnalysis": {
+      "hook": "意大利厂长扎根中国 牵起产业合作新纽",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010325",
+    "platform": "中新网",
+    "domain": "军事",
+    "track": "军事",
+    "title": "美军称对伊朗军事行动“第一枪”是发动太空和网络攻击",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759123.shtml",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "新华社快讯：美军参谋长联席会议主席凯恩2日称，美军此次对伊朗军事行动的“第一枪”，是发动太空和网络攻击，干扰了伊朗通信、港口作业和国防工业设施。",
+    "narrativeAnalysis": {
+      "hook": "美军称对伊朗军事行动“第一枪”是发动",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010326",
+    "platform": "中新网",
+    "domain": "军事",
+    "track": "军事",
+    "title": "俄外交部发表声明强烈谴责美以对伊朗军事打击",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759109.shtml",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "中新社莫斯科1月2日电 俄罗斯外交部2日发表声明，强烈谴责美国和以色列对伊朗实施新一轮军事打击，表示当前军事升级将导致中东地区局势急剧恶化。",
+    "narrativeAnalysis": {
+      "hook": "俄外交部发表声明强烈谴责美以对伊朗军",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010327",
+    "platform": "中新网",
+    "domain": "军事",
+    "track": "军事",
+    "title": "美以袭击造成伊朗161人死亡",
+    "author": "中新网·滚动",
+    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759113.shtml",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "新华社快讯：伊朗媒体2日报道说，美国和以色列当天对伊朗多地发动空袭，造成至少161人死亡。",
+    "narrativeAnalysis": {
+      "hook": "美以袭击造成伊朗161人死亡",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010339",
+    "platform": "媒体报道",
+    "domain": "储能",
+    "track": "储能",
+    "title": "阳光电源12月31日市盈率（TTM）16.14倍，历史分位23.0%（历史中低区间） - 同花顺财经",
+    "author": "同花顺财经",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sU0NmYUxiUVkteHBFbkcwLUdDeS1YR1pValR3QnRwLV92THctQmIxSHh6Z0hGa3ZoWHdfNnJmSFdadTM5Q3hBamwxYVk1d0JLWjFBMlZTRFJadzBmNUgza0VR?oc=5",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "阳光电源12月31日市盈率（TTM）16.14倍，历史分位23.0%（历史中低区间） 同花顺财经",
+    "narrativeAnalysis": {
+      "hook": "阳光电源12月31日市盈率（TTM）",
+      "structure": "（待拆解）",
+      "emotionCurve": "（待拆解）",
+      "transferable": []
+    }
+  },
+  {
+    "id": "a2027010340",
+    "platform": "中新网",
+    "domain": "储能",
+    "track": "储能",
+    "title": "从卖设备到建微电网 湖南新能源企业抱团闯非洲",
+    "author": "中新网·首页",
+    "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759027.shtml",
+    "published": "2027-01-02",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "collected": "2027-01-03"
+    },
+    "contentSummary": "从卖设备到建微电网 湖南新能源企业抱团闯非洲",
+    "narrativeAnalysis": {
+      "hook": "从卖设备到建微电网 湖南新能源企业抱",
       "structure": "（待拆解）",
       "emotionCurve": "（待拆解）",
       "transferable": []
@@ -380,138 +863,6 @@ window.DATA_INSPIRATION = [
     }
   },
   {
-    "id": "a2027010212",
-    "platform": "InfoQ",
-    "domain": "科技",
-    "track": "科技",
-    "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
-    "author": "InfoQ中文",
-    "link": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "Expo 团队推出基于 Rust 的“智能体原生”框架 Exact，支持单源码编译为 iOS、Android、Web、macOS 等多平台原生应用。",
-    "narrativeAnalysis": {
-      "hook": "Exact：面向 AI 原生的语言与",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010213",
-    "platform": "IT之家",
-    "domain": "科技",
-    "track": "科技",
-    "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
-    "author": "IT之家",
-    "link": "https://www.ithome.com/1/050/954.htm",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "IT之家 1 月 2 日消息，近期，一款免费工具 nv-uefi-unlocker 横空出世，可以帮助用户解锁 GPU 中被屏蔽的核心。继成功“开核”英伟达 R…",
-    "narrativeAnalysis": {
-      "hook": "英伟达 RTX 2070 Super",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010214",
-    "platform": "IT之家",
-    "domain": "科技",
-    "track": "科技",
-    "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
-    "author": "IT之家",
-    "link": "https://www.ithome.com/1/050/952.htm",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "IT之家 1 月 2 日消息，AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认，部分用户的录音、转写文字和 AI …",
-    "narrativeAnalysis": {
-      "hook": "AI 录音设备厂商 Plaud 确认",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010220",
-    "platform": "IT之家",
-    "domain": "科技",
-    "track": "科技",
-    "title": "中国电信香港开启实体电话卡线上转 eSIM 服务：支持港澳版苹果 iPhone 18/Duo、华为 Pura 80 Ultra 等手机",
-    "author": "IT之家",
-    "link": "https://www.ithome.com/1/050/951.htm",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "IT之家 1 月 2 日消息，中国电信香港现已开启线上实体手机卡转 eSIM 服务，符合条件的用户可直接通过线上渠道将实体 SIM 卡转换为 eSIM，无需前往…",
-    "narrativeAnalysis": {
-      "hook": "中国电信香港开启实体电话卡线上转 e",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010221",
-    "platform": "极客公园",
-    "domain": "科技",
-    "track": "科技",
-    "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
-    "author": "极客公园",
-    "link": "http://www.geekpark.net/news/376246",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰 1 月 1 日，伊隆 &middot; 马斯克（Elon Musk）在 X 平台…",
-    "narrativeAnalysis": {
-      "hook": "苹果 iPhone 18 标准版曝光",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010222",
-    "platform": "中新网",
-    "domain": "科技",
-    "track": "科技",
-    "title": "广东省青少年科技模型教育竞赛清远连南开赛",
-    "author": "中新网·首页",
-    "link": "https://www.chinanews.com.cn/dwq/2027/01-02/10758848.shtml",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "广东省青少年科技模型教育竞赛清远连南开赛",
-    "narrativeAnalysis": {
-      "hook": "广东省青少年科技模型教育竞赛清远连南",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
     "id": "a2027010228",
     "platform": "中新网",
     "domain": "财经",
@@ -532,358 +883,6 @@ window.DATA_INSPIRATION = [
       "emotionCurve": "（待拆解）",
       "transferable": []
     }
-  },
-  {
-    "id": "a2027010229",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "（经济观察）国际美妆品牌入华 海南试点辟新路",
-    "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "中新社海口1月2日电 (记者 王子谦)自2027年1月1日起，海南自贸港开展为期两年的优化离岛免税进口化妆品注册备案试点。业内人士认为，此举为国际美妆品牌进入中…",
-    "narrativeAnalysis": {
-      "hook": "（经济观察）国际美妆品牌入华 海南试",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010230",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
-    "author": "中新网·财经",
-    "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "中新网海口1月2日电 (曹柳)海口空港综合保税区扩区建设项目1日开工，为保税维修、航材贸易等重点业态集聚发展与深度融合提供载体支撑，为“修全球飞机”提供更大空间…",
-    "narrativeAnalysis": {
-      "hook": "海口空港综合保税区扩区开工 拓展“修",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010238",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "经济日报评论员：积聚奋发向上的时代力量——学习习近平主席二〇二七年新年贺词",
-    "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/ll/2027/01-02/10758915.shtml",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "岁月更迭，山河日新。在2027年到来之际，习近平主席发表新年贺词，深情回顾一年来中国经济砥砺奋进的非凡历程，用一个个难忘瞬间，定格成一幅“为梦想奋斗、为幸福打拼…",
-    "narrativeAnalysis": {
-      "hook": "经济日报评论员：积聚奋发向上的时代力",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010239",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "理响中国·党校微讲堂（第四季） | 第十五讲：如何增强居民消费能力改善消费意愿？",
-    "author": "中新网·滚动",
-    "link": "https://www.chinanews.com.cn/ll/2027/01-02/10758902.shtml",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "第十五讲",
-    "narrativeAnalysis": {
-      "hook": "理响中国·党校微讲堂（第四季） | ",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010256",
-    "platform": "中新网",
-    "domain": "军事",
-    "track": "军事",
-    "title": "伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
-    "author": "中新网·滚动",
-    "link": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215466.shtml",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "据伊朗媒体报道，伊斯兰革命领袖高级顾问赛义德·贾利利及其家人在美国和以色列的袭击中死亡。图为当地时间2024年7月2日，赛义德·贾利利在伊朗德黑兰的一家电视演播…",
-    "narrativeAnalysis": {
-      "hook": "伊斯兰革命领袖高级顾问赛义德·贾利利",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010257",
-    "platform": "中新网",
-    "domain": "军事",
-    "track": "军事",
-    "title": "美以对伊朗发动新一轮军事打击",
-    "author": "中新网·首页",
-    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "美以对伊朗发动新一轮军事打击",
-    "narrativeAnalysis": {
-      "hook": "美以对伊朗发动新一轮军事打击",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010258",
-    "platform": "中新网",
-    "domain": "军事",
-    "track": "军事",
-    "title": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
-    "author": "中新网·首页",
-    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
-    "narrativeAnalysis": {
-      "hook": "伊朗媒体：伊斯兰革命领袖高级顾问赛义",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010259",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "阳光电源（300274.SZ）新增一起对外投资，被投资公司为苏州明义微电子技术有限公司_公司新闻 - 证券之星",
-    "author": "证券之星",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81bnpjRTBKM3d2aTc5Rm8tMENnRWVLbXl1eGNOTnl5c3lvdUlERENlZW51bVpTcWxNS2hoeUhBcDY2TnBuZ3ZUV3o1Vmcwa3NXOG9DREd3cGJNa08xTDVWUmlmSTI?oc=5",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "阳光电源（300274.SZ）新增一起对外投资，被投资公司为苏州明义微电子技术有限公司_公司新闻 证券之星",
-    "narrativeAnalysis": {
-      "hook": "阳光电源（300274.SZ）新增一",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010260",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "阳光电源公布国际专利申请：“防爆门及储能设备” - 搜狐网",
-    "author": "搜狐网",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUdCMnF0bGVZXzg2UUk2TFNTWnNtSU9aTHBMeWpEZXNUSzBPQ3diRVp0THBFQ2hYVlVLNEFDWHVCYkRpSWhkdkJpeUp3MWh5bU5iM19MeURORHhPMVpTS2RrSUI0SnNnRHlMYmdnc3BlWXZfd1VKM1pRazlFTnhMb0k1RVZEOGNQ?oc=5",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "阳光电源公布国际专利申请：“防爆门及",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010261",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "上海南港2026年国产储能柜出口量首破1000台 - 新浪网",
-    "author": "新浪网",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NV2ZVbmxvb0luaVFQSXhEVFBENjV6SklUd21lcU13dDg2Z0FkZXlQMVY4cTIxSU53WVBVanViekQtYjhNWUxDMm9OQQ?oc=5",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "上海南港2026年国产储能柜出口量首",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010262",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "商用车也要进入换电时代了？五菱携手宁德时代，99秒满电开走 - 汽车之家",
-    "author": "汽车之家",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jUUM5M2taeWxDbmk1SVFfdzZoUTRMNE9xNTNYMTNabFlGLTBsRFc2VGtGSWRGaHg1WHlLTG9KUUZqM1g4MmxjNWZWLXN4MXEzaVhoc3k0WVhRakQ1VDEtaFlnckhqQWV0TGxn?oc=5",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "商用车也要进入换电时代了？五菱携手宁",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010263",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "宁德时代公布国际专利申请：“卷绕设备及卷绕方法” - 新浪网",
-    "author": "新浪网",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlRXYVJ6QWJmelVGU25YYkxCaFd2Y0M0Q05pRVpTc3NJZTM0SFJiakFHQXdPcnlPTGxTa2xPQ05XVU5BUXQ2amIwWXNCa1RQWEhHck1SemVXSXJJMExzbVg5dVVsbmJ4WHVUTnRmZlVsN00yMXd2U3hyTS1fZXpIcDBn?oc=5",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "宁德时代公布国际专利申请：“卷绕设备",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010264",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "奕境X9六座满载冬测解读：底盘质感、千伏补能与ADS 5，家庭出行够不够？ - 新浪网",
-    "author": "新浪网",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QLTVPMGtoeUpINnh2Y3ZCdzNjVGJMa0p6QXU0RVNDTTZFeXhoVzdyZzJ1Y25sTHBJa2c4UlJxMmhrV2R5MEwyMU85UkZ1OWdCc054N3A1T0ZKZWdrdnNr?oc=5",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "奕境X9六座满载冬测解读：底盘质感、千伏补能与ADS 5，家庭出行够不够？ 新浪网",
-    "narrativeAnalysis": {
-      "hook": "奕境X9六座满载冬测解读：底盘质感、",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010265",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "天赐材料与国轩高科深化合作，双项战略签约落地 - 汽车之家",
-    "author": "汽车之家",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2bDF5Y1pkN2QtbVhIWFZkdWNOWUxiTEw2X1JUTHNYX1VpanBTamFTMTEwaExBQkt1cWtYQjIwZUtCc1owdmhqR0oxd3liYU1aeUVSN000bmNWT1E?oc=5",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "天赐材料与国轩高科深化合作，双项战略",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010266",
-    "platform": "媒体报道",
-    "domain": "储能",
-    "track": "储能",
-    "title": "亿纬锂能预计去年净利润超60亿元，营收首度站上千亿元 - 新浪网",
-    "author": "新浪网",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckoyMmhxOThKOHFKWUQzeDZXeEtsYnJUOUtoWTYwUEJpRERteUFRR2lqMU8xaDJzZFVzN00wemwyUXhrVl83ckdWMndfQzNDZ2d3V1Mzbi1sdExtc29SZ2dmQUVKU3RlZjljelJhLXR5SVdiZlRVc05YaTR0akJyb1VUMA?oc=5",
-    "published": "2027-01-02",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "Comprehensive up-to-date news coverage, aggregated from sources all over the wor…",
-    "narrativeAnalysis": {
-      "hook": "亿纬锂能预计去年净利润超60亿元，营",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
-  },
-  {
-    "id": "a2027010240",
-    "platform": "中新网",
-    "domain": "财经",
-    "track": "财经",
-    "title": "跨年演出密集登场 澳门演艺经济为文旅市场注入活力",
-    "author": "中新网·首页",
-    "link": "https://www.chinanews.com.cn/dwq/2027/01-01/10758465.shtml",
-    "published": "2027-01-01",
-    "metrics": {
-      "likes": 0,
-      "comments": 0,
-      "collected": "2027-01-02"
-    },
-    "contentSummary": "跨年演出密集登场 澳门演艺经济为文旅市场注入活力",
-    "narrativeAnalysis": {
-      "hook": "跨年演出密集登场 澳门演艺经济为文旅",
-      "structure": "（待拆解）",
-      "emotionCurve": "（待拆解）",
-      "transferable": []
-    }
   }
 ];
-window.DATA_INSPIRATION_META = {"updatedAt":"2027-01-02","added":35,"total":40,"tracks":{"军事":8,"政治":8,"财经":8,"科技":8,"储能":8}};
+window.DATA_INSPIRATION_META = {"updatedAt":"2027-01-03","added":27,"total":40,"tracks":{"军事":8,"政治":8,"财经":8,"科技":8,"储能":8}};
